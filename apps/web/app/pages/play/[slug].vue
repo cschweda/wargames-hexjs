@@ -280,29 +280,30 @@ const menuItems = computed(() => [
 const sideColor = (side?: string) => INK.side[side ?? ""]?.fill ?? "#666";
 
 // legends are built from what the loaded terrain actually contains
-const TERRAIN_META: Record<string, { label: string; swatch: string }> = {
-  clear: { label: "Clear", swatch: INK.terrain.clear! },
-  forest: { label: "Forest", swatch: INK.terrain.forest! },
-  rough: { label: "Rough", swatch: INK.terrain.rough! },
-  forest_rough: { label: "Forest + rough", swatch: INK.terrain.forest_rough! },
-  water: { label: "Water (impassable)", swatch: INK.terrain.water! },
-  ferry_water: { label: "Ferry crossing", swatch: INK.terrain.water! },
-  sea: { label: "Sea (impassable)", swatch: "#8fb0c4" },
-  escarpment: { label: "Escarpment (defense ×2)", swatch: "#b3906b" },
-  fortress: { label: "Fortress (defense ×2)", swatch: "#8f5f3f" },
-  homebase: { label: "Home base (supplies enter)", swatch: "#7a6a8f" },
-  qattara: { label: "Qattara Depression (impassable)", swatch: "#cec4a4" },
-  qattara_partial: { label: "Qattara fringe", swatch: "#d8cead" },
+// labels here, colors in INK.terrain — the board and the legend share one palette
+const TERRAIN_LABELS: Record<string, string> = {
+  clear: "Clear",
+  forest: "Forest",
+  rough: "Rough",
+  forest_rough: "Forest + rough",
+  water: "Water (impassable)",
+  ferry_water: "Ferry crossing",
+  sea: "Sea (impassable)",
+  escarpment: "Escarpment (defense ×2)",
+  fortress: "Fortress (defense ×2)",
+  homebase: "Home base (supplies enter)",
+  qattara: "Qattara Depression (impassable)",
+  qattara_partial: "Qattara fringe",
 };
 const terrainKey = computed(() => {
   const hexes = G.spec.value?.terrain?.hexes ?? {};
   const present = new Set(Object.values(hexes).map((v) => v.t));
   present.delete("offmap");
-  const known = Object.keys(TERRAIN_META).filter((t) => present.has(t));
-  const unknown = [...present].filter((t) => !TERRAIN_META[t]).sort();
+  const known = Object.keys(TERRAIN_LABELS).filter((t) => present.has(t));
+  const unknown = [...present].filter((t) => !TERRAIN_LABELS[t]).sort();
   return [
-    ...known.map((t) => TERRAIN_META[t]!),
-    ...unknown.map((t) => ({ label: t.replace(/_/g, " "), swatch: "#999" })),
+    ...known.map((t) => ({ label: TERRAIN_LABELS[t]!, swatch: INK.terrain[t] ?? "#999" })),
+    ...unknown.map((t) => ({ label: t.replace(/_/g, " "), swatch: INK.terrain[t] ?? "#999" })),
   ];
 });
 const LINE_META: Array<{ flag: string; label: string; color: string; dash: string }> = [
@@ -311,8 +312,8 @@ const LINE_META: Array<{ flag: string; label: string; color: string; dash: strin
   { flag: "creek", label: "Creek (no crossing)", color: INK.creek, dash: "" },
   { flag: "ford", label: "Ford (+1 MP)", color: INK.ford, dash: "3,3" },
   { flag: "bridge", label: "Bridge", color: INK.bridge, dash: "" },
-  { flag: "water", label: "Water hexside (no ZOC, no attack)", color: "#8fb0c4", dash: "" },
-  { flag: "qattara", label: "Qattara edge", color: "#b8a888", dash: "3,3" },
+  { flag: "water", label: "Water hexside (no ZOC, no attack)", color: INK.waterSide, dash: "" },
+  { flag: "qattara", label: "Qattara edge", color: INK.qattaraSide, dash: "3,3" },
 ];
 const lineKey = computed(() => {
   const sides = (G.spec.value?.terrain as { sides?: Record<string, Record<string, unknown>> } | null)?.sides ?? {};

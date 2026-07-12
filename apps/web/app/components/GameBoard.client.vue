@@ -286,6 +286,25 @@ function draw() {
       }
     }
     for (const { a, b, f } of segments) {
+      // barrier hexsides (AK): water = solid, qattara edge = dotted
+      if (!f.water && !f.qattara) continue;
+      const mx = (a.x + b.x) / 2;
+      const my = (a.y + b.y) / 2;
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const len = Math.hypot(dx, dy) || 1;
+      const ex = (-dy / len) * rx * 0.62;
+      const ey = (dx / len) * rx * 0.62;
+      ctx.strokeStyle = f.water ? INK.waterSide : INK.qattaraSide;
+      ctx.lineWidth = f.water ? 4.5 : 3;
+      if (f.qattara && !f.water) ctx.setLineDash([3, 3]);
+      ctx.beginPath();
+      ctx.moveTo(mx - ex, my - ey);
+      ctx.lineTo(mx + ex, my + ey);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+    for (const { a, b, f } of segments) {
       if (!f.road && !f.trail) continue;
       ctx.strokeStyle = INK.road;
       ctx.lineWidth = f.road ? 4 : 2.2;
