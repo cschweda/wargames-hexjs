@@ -1,0 +1,15 @@
+{
+ "module": "Blue and Gray Complete",
+ "version": "1.0",
+ "slug": "shiloh",
+ "steps": [
+  "read 1684 zip entries; 1671 images; 0 PDF(s)",
+  "buildFile: 3 map(s), 901 piece slot(s), 11 bundled setup(s), 0 deck(s), 2 chart/help window(s)",
+  "boards: 'Antietam' [hex], 'Cemetery Hill' [hex], 'Chattanooga' [hex], 'Chickamauga' [hex], 'Fredericksburg' [hex], 'Grand Chancellorsville' [hex], 'Hooker and Lee' [hex], 'Road to Richmond' [hex], 'Road to Vicksburg' [hex], 'Shiloh' [hex], 'The Wilderness' [hex], '' [no grid], 'Leader Display' [no grid] — pick one with --board <name>",
+  "board selected: 'Shiloh'",
+  "hex grid on board 'Shiloh': dx=95.1 dy=120 x0=14 y0=42 sideways=false",
+  "sides from PlayerRoster: Union, CSA",
+  "extracted module -> ingest-staging/bg-complete/extracted"
+ ],
+ "problems": []
+}

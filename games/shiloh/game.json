@@ -1,0 +1,922 @@
+{
+ "name": "Blue & Gray — Shiloh: The Battle for Tennessee (SPI 1975)",
+ "tier": 2,
+ "tier_note": "Tier 2: Standard Rules movement + combat fully enforced. Shiloh exclusives NOT enforced (see source_defects): the Union first-two-turn withdrawal compulsion, gunboat fire, leader counters, Attack Effectiveness [11.0, optional].",
+ "grid": {
+  "orient": "flat",
+  "dx": 95.1,
+  "dy": 120,
+  "x0": 14,
+  "y0": 42,
+  "stagger": true,
+  "stagger_sign": 1,
+  "odd_row_carry": 1,
+  "provenance": "module buildFile HexGrid (dx=95.1 dy=120 x0=14 y0=42, board 'Shiloh'); print-validated: 6 hex-number anchors read off the scan match, and all 54 at-start positions from the module setup resolve to labeled hexes",
+  "hexnum_digits": 2
+ },
+ "assets": {
+  "map": "assets/Shiloh map.png",
+  "counters_dir": "assets/counters_dir"
+ },
+ "ui": {
+  "counter_px": 75
+ },
+ "terrain_file": "terrain.json",
+ "scenario": "scenario_start.json",
+ "sides": {
+  "order": [
+   "Union",
+   "Confederate"
+  ],
+  "default": "Union",
+  "labels": {
+   "Union": "Union",
+   "Confederate": "Confederate"
+  },
+  "detect_tokens": {}
+ },
+ "stats": {
+  "patterns": [
+   [
+    "Reserve Artillery s",
+    [
+     4,
+     4,
+     6
+    ]
+   ],
+   [
+    "I Corps Cavalry s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "1/II Artillery s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "2/II Artillery s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "Army Artillery s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "1/I Artillery s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "2/I Artillery s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "III Artillery s",
+    [
+     4,
+     4,
+     6
+    ]
+   ],
+   [
+    "Army Cavalry s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "Anderson s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Chalmers s",
+    [
+     7,
+     7,
+     6
+    ]
+   ],
+   [
+    "Stephens s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "Gladden s",
+    [
+     7,
+     7,
+     6
+    ]
+   ],
+   [
+    "Hindman s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Jackson s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Johnson s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Russell s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Statham s",
+    [
+     9,
+     9,
+     6
+    ]
+   ],
+   [
+    "Stewart s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Cleburne",
+    [
+     9,
+     9,
+     6
+    ]
+   ],
+   [
+    "Gibson s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Trabue s",
+    [
+     9,
+     9,
+     6
+    ]
+   ],
+   [
+    "Army A s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "Bowen s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Pond s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Wood s",
+    [
+     9,
+     9,
+     6
+    ]
+   ],
+   [
+    "Army s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "10/4 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "19/4 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "22/4 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "11/5 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "14/5 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "5A r s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "1/1 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "1/2 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "1/3 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "1/4 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "1/5 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "1/6 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "2/1 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "2/2 s",
+    [
+     8,
+     8,
+     6
+    ]
+   ],
+   [
+    "2/4 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "2/5 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "2/6 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "3/1 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "3/2 s",
+    [
+     8,
+     8,
+     6
+    ]
+   ],
+   [
+    "3/4 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "3/5 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "4/5 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "5/2 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "Tyler",
+    [
+     0,
+     2,
+     0
+    ]
+   ],
+   [
+    "4/2 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "6/2 s",
+    [
+     6,
+     6,
+     6
+    ]
+   ],
+   [
+    "2/3 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "3/3 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   [
+    "2bA s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "1A s",
+    [
+     4,
+     4,
+     6
+    ]
+   ],
+   [
+    "2A s",
+    [
+     4,
+     4,
+     6
+    ]
+   ],
+   [
+    "4A s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "5A s",
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   [
+    "6A s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "3C s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "4C s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "5C s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "6C s",
+    [
+     1,
+     1,
+     6
+    ]
+   ],
+   [
+    "3A s",
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   [
+    "6 s",
+    [
+     5,
+     5,
+     6
+    ]
+   ]
+  ],
+  "default": [
+   0,
+   0,
+   6
+  ],
+  "provenance": "strengths read from the module's counter art (montage-verified, every counter); B&G Standard: att = def = printed strength, MA 6 universally (matches the validated Chickamauga stats); Tyler the gunboat is encoded inert [0,2,0] pending its exclusive rules"
+ },
+ "classes": {
+  "artillery": [
+   "Stewart s",
+   "1/I Artillery s",
+   "1/II Artillery s",
+   "2/I Artillery s",
+   "2/II Artillery s",
+   "III Artillery s",
+   "Army Artillery s",
+   "Reserve Artillery s",
+   "1A s",
+   "2A s",
+   "4A s",
+   "5A s",
+   "6A s",
+   "Army A s",
+   "5A r s",
+   "3A s",
+   "2bA s"
+  ],
+  "cavalry": [
+   "Army Cavalry s",
+   "I Corps Cavalry s",
+   "3C s",
+   "4C s",
+   "5C s",
+   "6C s"
+  ],
+  "gunboat": [
+   "Tyler"
+  ]
+ },
+ "movement": {
+  "impassable_terrain": [
+   "offmap",
+   "water"
+  ],
+  "terrain_mp": {
+   "clear": 1,
+   "forest": 3,
+   "rough": 3,
+   "forest_rough": 6,
+   "ferry_water": 99
+  },
+  "default_mp": 1,
+  "hexside_rules": [
+   {
+    "feature": "creek",
+    "value": true,
+    "effect": "prohibit",
+    "unless": "crossing",
+    "cite": "[TEC on the map] Creek Hexside: may only cross at bridges (or fords); may only attack across bridges (or fords)"
+   },
+   {
+    "feature": "road",
+    "value": true,
+    "effect": "override",
+    "mp": 1,
+    "cite": "[TEC] Road Hex: 1 MP; negates effect of other terrain in hex if entered through road hexside"
+   },
+   {
+    "feature": "ford",
+    "value": true,
+    "effect": "add",
+    "mp": 1,
+    "cite": "[TEC] Ford Hexside: 1 MP additional to cross"
+   },
+   {
+    "feature": "ferry",
+    "value": true,
+    "effect": "override",
+    "mp": 3,
+    "cite": "[TEC] River Ferry Hexside (Shiloh, Antietam only): 3 MP (see 5.24); attack not allowed"
+   }
+  ],
+  "zoc": {
+   "exerts": true,
+   "stop_on_enter": true,
+   "locked_at_start": true,
+   "blocked_by_prohibited_hexsides": true,
+   "blocked_by_side_features": [
+    {
+     "feature": "ferry",
+     "value": true
+    }
+   ],
+   "exempt_classes": [
+    "gunboat"
+   ],
+   "cite": "[6.0] all units must cease movement on entering an Enemy-Controlled hex; [5.13]/[6.3] a unit may NEVER exit an EZOC hex during any Movement Phase - only retreat/advance as a combat result or removal of the exerting unit (locked_at_start); [6.6] ZOCs never extend through non-Bridge non-Ford Creek hexsides (creek sides carry the prohibit rule, bridge/ford sides carry 'crossing' and stay open); [6.2] no extra MP to enter; [18.25] the Train has no ZOC — shared Standard Rules; ferry hexsides never carry ZOC (attack not allowed across them per the TEC)"
+  },
+  "stacking": {
+   "max": 2,
+   "exempt_classes": [],
+   "cite": "[5.32] a maximum of two units, regardless of strength or unit type, may be stacked in a single hex; [5.31] free pass-through of friendly hexes; [5.33] unlimited pass-through per phase. The Train unit never stacks at all and blocks even friendly pass-through - enforced by the gate, [18.21/18.22]"
+  },
+  "class_rules": {
+   "gunboat": {
+    "no_stack": true,
+    "cite": "gunboat encoded inert pending exclusive rules (see source_defects)"
+   }
+  },
+  "contact_blocked_features": [
+   "ferry"
+  ],
+  "pass_through_friendly": true,
+  "night": {
+   "turns": [
+    7
+   ],
+   "cite": "[10.x Standard + the map's Turn Record Track: GT 7 tinted NIGHT] no combat of any kind; may not enter an enemy ZOC"
+  }
+ },
+ "combat": {
+  "provenance": "shared Standard Rules: the CRT and TEC printed on the Shiloh map sheet were read and matched the Chickamauga transcription exactly (same 10 columns, same 60 cells, same 6-1/1-5 clamps, same doubling); artillery/mandatory/retreat/advance sections carry over verbatim",
+  "crt": {
+   "columns": [
+    "1-5",
+    "1-4",
+    "1-3",
+    "1-2",
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1",
+    "6-1"
+   ],
+   "rows": {
+    "1": [
+     "Ar",
+     "Ar",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "De",
+     "De",
+     "De",
+     "De"
+    ],
+    "2": [
+     "Ar",
+     "Ar",
+     "Ar",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "De",
+     "De"
+    ],
+    "3": [
+     "Ar",
+     "Ar",
+     "Ar",
+     "Ar",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "De"
+    ],
+    "4": [
+     "Ae",
+     "Ar",
+     "Ar",
+     "Ar",
+     "Ar",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr",
+     "Dr"
+    ],
+    "5": [
+     "Ae",
+     "Ae",
+     "Ar",
+     "Ar",
+     "Ar",
+     "Ar",
+     "Dr",
+     "Ex",
+     "Ex",
+     "Dr"
+    ],
+    "6": [
+     "Ae",
+     "Ae",
+     "Ae",
+     "Ae",
+     "Ar",
+     "Ar",
+     "Ex",
+     "Ex",
+     "Ex",
+     "Ex"
+    ]
+   },
+   "results": {
+    "Ae": "Attacker Eliminated - all attacking units removed [7.6]",
+    "De": "Defender Eliminated - all defending units removed [7.6]",
+    "Ex": "Exchange - all defenders eliminated; the attacker eliminates participating units whose total PRINTED strength >= the defenders' total printed strength (bombarding artillery participated but is immune to results 8.15 and cannot be chosen) [7.6]",
+    "Ar": "Attacker Retreats - all attacking units retreat one hex [7.7] (bombarding artillery immune, may take it voluntarily [8.16])",
+    "Dr": "Defender Retreats - all defending units retreat one hex [7.7]"
+   },
+   "cite": "[7.6] Combat Results Table, 1d6 cross-indexed with the odds column"
+  },
+  "odds": {
+   "rounding": "defender",
+   "clamp_high": [
+    6,
+    1
+   ],
+   "clamp_low": [
+    1,
+    5
+   ],
+   "cite": "[7.0] ratio rounded down always in favor of the defender (13:4 -> 3-1); CRT note: attacks greater than 6-1 are treated as 6-1, attacks worse than 1-5 are treated as 1-5 (both still ROLL - unlike AK there is no automatic elimination); [7.9] the attacker may voluntarily announce lower odds before rolling"
+  },
+  "defense_double_terrain": [
+   "rough",
+   "forest_rough"
+  ],
+  "defense_double_cite": "[9.0 TEC] defender doubled in Rough and Forest&Rough hexes; [7.4] the increase is a multiple, effects NOT cumulative - the single best benefit applies",
+  "defense_double_hexside": {
+   "features": [
+    "bridge",
+    "ford"
+   ],
+   "cite": "[9.0 TEC + deluxe 9.0 clarification] defender doubled when ALL adjacent attacking units attack across Bridge or Ford hexsides (non-adjacent bombarding artillery does not affect this); a unit attacked SOLELY by bombarding artillery is doubled when the LOS crosses a Ford/Bridge/Creek hexside or an impassable hex"
+  },
+  "artillery": {
+   "range": [
+    2,
+    3
+   ],
+   "los_blocking_terrain": [
+    "forest",
+    "forest_rough"
+   ],
+   "cite": "[8.0] artillery bombards non-adjacent units 2-3 hexes distant (range counts the target hex, not the firer's [8.12]); [8.41] in an EZOC artillery MUST join a normal attack and may not bombard; [8.13] bombardment hits a single hex ([8.14] stacked artillery must share the target); [8.15] bombarding artillery suffers no combat results; [8.2] combined attacks add bombarding strength to adjacent friends, within range of any one defending hex [8.22]; [8.3] LOS center-to-center, blocked by intervening Forest / Forest&Rough (rough alone does not block [8.33], target and firer hexes never block [8.34], units never block [8.35]); hexside-congruent LOS blocked only if BOTH adjacent hexes block [8.32]; [8.45] may bombard across a creek hexside even when the target is the only adjacent enemy; [8.51] artillery never adds defensive strength to another unit"
+  },
+  "mandatory": {
+   "cite": "[7.0] combat between adjacent opposing units is mandatory; [7.11] every enemy unit with friendly units in its ZOC must be attacked; [7.12] every phasing unit in an EZOC at the end of movement must attack, and every friendly unit adjacent to an enemy must participate; [7.23] a unit in the ZOC of more than one enemy must attack all not engaged by others; [7.13] any number of attackers from the six adjacent hexes plus artillery in range; [7.14] each unit attacks once, each defender is attacked once per phase; [7.21] a defending stack is attacked as a single total strength; [7.22] attackers stacked together attack as one; [7.24/7.25] multi-hex combat requires all attackers adjacent to all defenders (bombarding artillery exempt); adjacency across a non-bridge/ford creek hexside is NOT contact (no ZOC [6.6], attacks only across bridges/fords [9.0 TEC])"
+  },
+  "retreat": {
+   "distance": 1,
+   "cite": "[7.71] owner retreats his units one hex out of all EZOCs, direction owner's choice, stack may split; [7.72] never into prohibited hexes/hexsides or EZOC - if no hex is open the unit is ELIMINATED; [7.73] may stack (within limits) with a friendly stack not in an EZOC, or displace [7.8]; [7.74] a retreated unit adds nothing to a later bombardment defense but suffers the result; [7.8] displacement: moved-back friendly unit retreats likewise, chains allowed, displaced-to-elimination eliminates the retreating unit instead, displaced artillery not yet fired may not fire this phase, 1-for-1 per stack, only when no other path exists"
+  },
+  "advance": {
+   "cite": "[7.75] when a hex is vacated as a result of combat ONE victorious participating unit may advance into it, regardless of EZOC, immediately, before any other combat resolution; never forced; max one hex; after advancing it may neither attack nor be attacked that phase; [7.76] only one unit advances even if two hexes were vacated"
+  },
+  "victory": {
+   "cite": "[17.0] most Victory Points at the end of GT 15 wins; 1 VP per enemy CSP eliminated; Union 1 VP per own CSP exited, Confederate 10 VP per own CSP exited (LOC condition 17.31); Confederate +10 VP if the Union Train fails to exit; end-of-game occupation VPs (Union: 1920=10, 2311=20; Confederate: 0211=20, 0502=20; either: 0822/1108/1115=5 each, start ownership per 17.23); [17.32] Union units unable to trace a 10-hex path to a road exiting 0101/0111 at game end count as destroyed"
+  },
+  "train": {
+   "cite": "[18.11] the Train may never attack; adjacent to a Confederate unit in the Union Combat Phase it must automatically retreat (no Confederate advance after); [18.12] defense strength 1; [18.21/18.22] never stacks, no unit moves through its hex, it moves through no one; [18.23] MA 6 along Roads/Trails ONLY - forced retreat to a non-road/trail hex destroys it; [18.24] may displace and be displaced; [18.25] no ZOC, Confederates are never required to attack it"
+  }
+ },
+ "credits": {
+  "game": {
+   "title": "Shiloh: The Battle for Tennessee, 6-7 April 1862",
+   "publisher": "Simulations Publications, Inc. (SPI), 1975 — Blue & Gray quad"
+  },
+  "module": "'Blue and Gray Complete' VASSAL module v1.0 (William Hay archive; 2.x modules by Stephen Oliver), hosted at vassalengine.org"
+ },
+ "source_defects": {
+  "note": "Register of gaps and inferences in THIS encoding (not defects in the printed game). Authority ladder: printed-on-map > module data > secondary source > inference — anything below 'printed' stays unenforced or is marked here.",
+  "list": [
+   {
+    "id": "union-withdrawal-compulsion-unenforced",
+    "kind": "unenforced_exclusive",
+    "defect": "The exclusive rules compel all Union units not adjacent to an enemy to move one hex north/northeast during GTs 1-2 (the surprise).",
+    "resolution": "NOT enforced — umpire it yourself; the AI ignores it. Enforcement needs the rules folder for the exact wording.",
+    "authority": "secondary source (Wikipedia)"
+   },
+   {
+    "id": "gunboat-rules-unencoded",
+    "kind": "unenforced_exclusive",
+    "defect": "USS Tyler is on the map (the module places it in the river) but its exclusive fire rules are unavailable.",
+    "resolution": "Encoded inert: MA 0, defense 2, exerts no ZOC, never attacked (river adjacency is not contact); it scores nothing.",
+    "authority": "declared umpired"
+   },
+   {
+    "id": "reinforcement-schedule-inference",
+    "kind": "inference",
+    "defect": "Per-unit arrival turns are not machine-readable.",
+    "resolution": "Module setup places the 12 reinforcement counters ON Turn Record boxes 5/6/9, matching the track's printed 'Union Reinf' labels — encoded accordingly. Entry hexes from the 'UNION' labels printed at the map edges (0901 road; 1904 east road; 1408 Pittsburg Landing for steamer arrivals).",
+    "authority": "module data + printed track"
+   },
+   {
+    "id": "ferry-crossing-model",
+    "kind": "inference",
+    "defect": "[5.24]'s exact ferry procedure is in the unavailable rules folder; the TEC prints 'River Ferry Hexside: 3 MP; attack not allowed'.",
+    "resolution": "Hex 1608 is enterable ONLY via the two ferry hexsides at 3 MP each (bank-to-bank = 6 MP); units may end mid-crossing; no ZOC and no combat contact across ferry hexsides.",
+    "authority": "printed TEC + inference"
+   },
+   {
+    "id": "first-player-inference",
+    "kind": "inference",
+    "defect": "The rules folder naming the first player is unavailable.",
+    "resolution": "Confederate moves first: the CSA is the dawn attacker, the Union withdrawal compulsion presumes it, and the Chickamauga precedent names the historical attacker first.",
+    "authority": "inference (history + series precedent)"
+   },
+   {
+    "id": "victory-secondary-source",
+    "kind": "inference",
+    "defect": "The exclusive victory text is in the unavailable folder.",
+    "resolution": "Encoded from the secondary source: CSA VP>=2x Union, or Landing+VP>=Union; Union: Landing + VP > half CSA; else draw. Landing = hex 1408 (printed on the map).",
+    "authority": "secondary source (Wikipedia) + printed map label"
+   },
+   {
+    "id": "attack-effectiveness-optional",
+    "kind": "unenforced_optional",
+    "defect": "[11.0] Attack Effectiveness (Ar bars further attacks that day) is an optional Standard rule.",
+    "resolution": "Not enforced, same as the Chickamauga encoding.",
+    "authority": "shared Standard precedent"
+   },
+   {
+    "id": "leaders-unencoded",
+    "kind": "unenforced_exclusive",
+    "defect": "Five CSA leader counters (Johnston, Beauregard-side commands) ship with the module but have no Standard rules.",
+    "resolution": "Excluded from the scenario.",
+    "authority": "declared umpired"
+   },
+   {
+    "id": "terrain-machine-traced",
+    "kind": "provenance",
+    "defect": "Hex terrain and hexside features are machine-traced from the scan (tools/ingest/src/tracesides.mjs) with manual overrides for the bridge, two fords and the ferry.",
+    "resolution": "Proofed via the rendered overlay (creek chains continuous, road network connected, crossings verified at zoom); residual risk: individual forest/clear edges. The Art/Data toggle shows the data over the very scan it came from.",
+    "authority": "traced + spot-proofed"
+   }
+  ]
+ }
+}

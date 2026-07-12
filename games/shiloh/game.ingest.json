@@ -1,0 +1,5508 @@
+{
+ "name": "Blue and Gray Complete",
+ "ingested_from": "Blue and Gray Complete.vmod",
+ "grid": {
+  "orient": "flat",
+  "dx": 95.1,
+  "dy": 120,
+  "x0": 14,
+  "y0": 42,
+  "stagger": true,
+  "stagger_sign": 1,
+  "odd_row_carry": 1,
+  "provenance": "hexgrid-direct (flat-top mapping validated on Westwall/Arnhem in the reference engine); module numbering: first=H hType=N vType=N hOff=0 vOff=0 stagger=true — hex LABELS unverified, geometry is what matters for Tier 0",
+  "hexnum_digits": 2
+ },
+ "assets": {
+  "map": "../../ingest-staging/shiloh/extracted/images/Shiloh map.png",
+  "counters_dir": "../../ingest-staging/shiloh/extracted/images"
+ },
+ "sides": {
+  "order": [
+   "Union",
+   "CSA"
+  ],
+  "default": "CSA",
+  "detect_tokens": {},
+  "provenance": "order/default UNVERIFIED — set detect_tokens from counter naming"
+ },
+ "stats": {
+  "patterns": [],
+  "default": [
+   0,
+   0,
+   4
+  ],
+  "provenance": "UNVERIFIED placeholder — transcribe attack/defense/MA from the counters and rulebook"
+ },
+ "movement": {
+  "impassable_terrain": [
+   "offmap"
+  ],
+  "terrain_mp": {},
+  "default_mp": 1,
+  "hexside_rules": [],
+  "zoc": {
+   "exerts": false
+  },
+  "provenance": "Tier 0 free play only: no terrain, no ZOC, no enforcement. Author terrain.json and rules from the rulebook to earn Tier 1."
+ },
+ "counters": [
+  {
+   "name": "3/2/V a",
+   "gpid": "1",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/I a",
+   "gpid": "2",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/I a",
+   "gpid": "3",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/I a",
+   "gpid": "4",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/1/I a",
+   "gpid": "5",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/I a",
+   "gpid": "6",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/I a",
+   "gpid": "7",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/I a",
+   "gpid": "8",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/I a",
+   "gpid": "9",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/I a",
+   "gpid": "10",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/II a",
+   "gpid": "11",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/II a",
+   "gpid": "12",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/V a",
+   "gpid": "13",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/IX a",
+   "gpid": "14",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/K/IX a",
+   "gpid": "15",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/K/IX a",
+   "gpid": "16",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/V a",
+   "gpid": "17",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/V a",
+   "gpid": "18",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XII a",
+   "gpid": "19",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IV a",
+   "gpid": "20",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/I a",
+   "gpid": "21",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/II a",
+   "gpid": "22",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/II a",
+   "gpid": "23",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/V a",
+   "gpid": "24",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IX a",
+   "gpid": "25",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/IX a",
+   "gpid": "26",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/IX a",
+   "gpid": "27",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/IX a",
+   "gpid": "28",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XII a",
+   "gpid": "29",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XII a",
+   "gpid": "30",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/VI a",
+   "gpid": "31",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/VI a",
+   "gpid": "32",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/VI a",
+   "gpid": "33",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/IV a",
+   "gpid": "34",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/II a",
+   "gpid": "35",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/II a",
+   "gpid": "36",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/II a",
+   "gpid": "37",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/II a",
+   "gpid": "38",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/II a",
+   "gpid": "39",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/V a",
+   "gpid": "40",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/V a",
+   "gpid": "41",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/XII a",
+   "gpid": "42",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/XII a",
+   "gpid": "43",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/VI a",
+   "gpid": "44",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/VI a",
+   "gpid": "45",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/VI a",
+   "gpid": "46",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/V a",
+   "gpid": "47",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/IX a",
+   "gpid": "48",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/IV a",
+   "gpid": "49",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1C a",
+   "gpid": "50",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3C a",
+   "gpid": "51",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4C a",
+   "gpid": "52",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "5C a",
+   "gpid": "53",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2C a",
+   "gpid": "54",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "B a",
+   "gpid": "55",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "C a",
+   "gpid": "56",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "A a",
+   "gpid": "57",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Game Turn",
+   "gpid": "58",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "JR Jones a",
+   "gpid": "59",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Featherstone a",
+   "gpid": "60",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilcox a",
+   "gpid": "61",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pryor a",
+   "gpid": "62",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mahone a",
+   "gpid": "63",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Toombs a",
+   "gpid": "64",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Dayton a",
+   "gpid": "65",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kemper a",
+   "gpid": "66",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Garland a",
+   "gpid": "67",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ripley a",
+   "gpid": "68",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Barksdale a",
+   "gpid": "69",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kershaw a",
+   "gpid": "70",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Semmes a",
+   "gpid": "71",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cobb a",
+   "gpid": "72",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Armistead a",
+   "gpid": "73",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright a",
+   "gpid": "74",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "GT Anderson a",
+   "gpid": "75",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pickett a",
+   "gpid": "76",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jenkins a",
+   "gpid": "77",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Law a",
+   "gpid": "78",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Evans a",
+   "gpid": "79",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Winder a",
+   "gpid": "80",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Taliaferro a",
+   "gpid": "81",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hays a",
+   "gpid": "82",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Trimble a",
+   "gpid": "83",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Colquit a",
+   "gpid": "84",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rodes a",
+   "gpid": "85",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lawton a",
+   "gpid": "86",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hood a",
+   "gpid": "87",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Starke a",
+   "gpid": "88",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Early a",
+   "gpid": "89",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "GB Anderson",
+   "gpid": "90",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "JG Walker a",
+   "gpid": "91",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "AP Hill a",
+   "gpid": "92",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Roberston a",
+   "gpid": "93",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hampton a",
+   "gpid": "94",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "FH Lee a",
+   "gpid": "95",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pelham a",
+   "gpid": "96",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Washington a",
+   "gpid": "97",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "SD Lee a",
+   "gpid": "98",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cutts a",
+   "gpid": "99",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jones a",
+   "gpid": "100",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Army s",
+   "gpid": "155",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/5 s",
+   "gpid": "156",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6 s",
+   "gpid": "157",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/6 s",
+   "gpid": "158",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/5 s",
+   "gpid": "159",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/5 s",
+   "gpid": "160",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/5 s",
+   "gpid": "161",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "10/4 s",
+   "gpid": "162",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3 s",
+   "gpid": "163",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3 s",
+   "gpid": "164",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3 s",
+   "gpid": "165",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "19/4 s",
+   "gpid": "166",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "22/4 s",
+   "gpid": "167",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "14/5 s",
+   "gpid": "168",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/4 s",
+   "gpid": "169",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2 s",
+   "gpid": "170",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/4 s",
+   "gpid": "171",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/4 s",
+   "gpid": "172",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1 s",
+   "gpid": "173",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/6 s",
+   "gpid": "174",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1 s",
+   "gpid": "175",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1 s",
+   "gpid": "176",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/2 s",
+   "gpid": "177",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "11/5 s",
+   "gpid": "178",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "5/2 s",
+   "gpid": "179",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6/2 s",
+   "gpid": "180",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2 s",
+   "gpid": "181",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2 s",
+   "gpid": "182",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4C s",
+   "gpid": "183",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6C s",
+   "gpid": "184",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3C s",
+   "gpid": "185",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "5C s",
+   "gpid": "186",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6A s",
+   "gpid": "187",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3A s",
+   "gpid": "188",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4A s",
+   "gpid": "189",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "5A s",
+   "gpid": "190",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2A s",
+   "gpid": "191",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1A s",
+   "gpid": "192",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Army A s",
+   "gpid": "193",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2bA s",
+   "gpid": "194",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Tyler",
+   "gpid": "195",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lexington",
+   "gpid": "196",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stephens s",
+   "gpid": "197",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jackson s",
+   "gpid": "198",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Johnson s",
+   "gpid": "199",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hindman s",
+   "gpid": "200",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pond s",
+   "gpid": "201",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson s",
+   "gpid": "202",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Russell s",
+   "gpid": "203",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gibson s",
+   "gpid": "204",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stewart s",
+   "gpid": "205",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bowen s",
+   "gpid": "206",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Chalmers s",
+   "gpid": "207",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gladden s",
+   "gpid": "208",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wood s",
+   "gpid": "213",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cleburne",
+   "gpid": "209",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Statham s",
+   "gpid": "210",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Trabue s",
+   "gpid": "211",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "I Corps Cavalry s",
+   "gpid": "212",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Army Cavalry s",
+   "gpid": "214",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Army Artillery s",
+   "gpid": "215",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/I Artillery s",
+   "gpid": "216",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/I Artillery s",
+   "gpid": "217",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/II Artillery s",
+   "gpid": "218",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "III Artillery s",
+   "gpid": "219",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reserve Artillery s",
+   "gpid": "220",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/II Artillery s",
+   "gpid": "221",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/V g",
+   "gpid": "222",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/XI g",
+   "gpid": "223",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/XI g",
+   "gpid": "224",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/V g",
+   "gpid": "225",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/I g",
+   "gpid": "226",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/XI g",
+   "gpid": "227",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/I g",
+   "gpid": "228",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/II g",
+   "gpid": "229",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/II g",
+   "gpid": "230",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/XII g",
+   "gpid": "231",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/XII g",
+   "gpid": "232",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/II g",
+   "gpid": "233",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/V g",
+   "gpid": "234",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/VI g",
+   "gpid": "235",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/I g",
+   "gpid": "236",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/VI g",
+   "gpid": "237",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/VI g",
+   "gpid": "238",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/III g",
+   "gpid": "239",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/III g",
+   "gpid": "240",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2 Cavalry g",
+   "gpid": "241",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2 Cavalry g",
+   "gpid": "242",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Res Cavalry g",
+   "gpid": "243",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1 Cavalry g",
+   "gpid": "244",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1 Cavalry g",
+   "gpid": "245",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1 Cavalry g",
+   "gpid": "246",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2 Cavalry g",
+   "gpid": "247",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Reg g",
+   "gpid": "248",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Vol g",
+   "gpid": "249",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/Vol g",
+   "gpid": "250",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/Vol g",
+   "gpid": "251",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Vol g",
+   "gpid": "252",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Heth g",
+   "gpid": "253",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Anderson g",
+   "gpid": "254",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Pickett g",
+   "gpid": "255",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Pickett g",
+   "gpid": "256",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Rodes g",
+   "gpid": "257",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Heth g",
+   "gpid": "258",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Pender g",
+   "gpid": "259",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/McLaws g",
+   "gpid": "260",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Hood g",
+   "gpid": "261",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Early g",
+   "gpid": "262",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Early g",
+   "gpid": "263",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Hood g",
+   "gpid": "264",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Pender g",
+   "gpid": "265",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Johnson g",
+   "gpid": "266",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Johnson g",
+   "gpid": "267",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/McLaws g",
+   "gpid": "268",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Rodes g",
+   "gpid": "269",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Anderson g",
+   "gpid": "270",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "F Lee g",
+   "gpid": "271",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "W Lee g",
+   "gpid": "272",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Robertson g",
+   "gpid": "273",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jenkins g",
+   "gpid": "274",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hampton g",
+   "gpid": "275",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McIntosh g",
+   "gpid": "276",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Nelson g",
+   "gpid": "277",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Brown g",
+   "gpid": "278",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pegram g",
+   "gpid": "279",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Alexander g",
+   "gpid": "280",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XIV c",
+   "gpid": "281",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/XIV c",
+   "gpid": "282",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/XXI c",
+   "gpid": "283",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/XXI c",
+   "gpid": "284",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/XXI c",
+   "gpid": "285",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/XXI c",
+   "gpid": "286",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/Res c",
+   "gpid": "287",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XXI c",
+   "gpid": "288",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/XXI c",
+   "gpid": "289",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/XIV c",
+   "gpid": "290",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/XIV c",
+   "gpid": "291",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/XIV c",
+   "gpid": "292",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XIV c",
+   "gpid": "293",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XIV c",
+   "gpid": "294",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/XIV c",
+   "gpid": "295",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/XIV c",
+   "gpid": "296",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/4/XIV c",
+   "gpid": "297",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/4/XIV c",
+   "gpid": "298",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XXI c",
+   "gpid": "299",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/Res c",
+   "gpid": "300",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XXI c",
+   "gpid": "301",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/XX c",
+   "gpid": "302",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/XX c",
+   "gpid": "303",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XX c",
+   "gpid": "304",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XX c",
+   "gpid": "305",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XX c",
+   "gpid": "306",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/XX c",
+   "gpid": "307",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/XX c",
+   "gpid": "308",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/XX c",
+   "gpid": "309",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/Res c",
+   "gpid": "310",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilder c",
+   "gpid": "311",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1 Cavalry c",
+   "gpid": "312",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1 Cavalry c",
+   "gpid": "313",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1 Cavalry c",
+   "gpid": "314",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2 Cavalry c",
+   "gpid": "315",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2 Cavalry c",
+   "gpid": "316",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XIV Artillery c",
+   "gpid": "317",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XXI Artillery c",
+   "gpid": "318",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XX Artillery c",
+   "gpid": "319",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Union Supply Train c",
+   "gpid": "320",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stovall c",
+   "gpid": "322",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Fulton c",
+   "gpid": "323",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kelly c",
+   "gpid": "324",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Humphrey c",
+   "gpid": "325",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Robertson c",
+   "gpid": "326",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Benning",
+   "gpid": "327",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Strahl c",
+   "gpid": "328",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Maney c",
+   "gpid": "329",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Helm c",
+   "gpid": "330",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Adams c",
+   "gpid": "331",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Brown c",
+   "gpid": "332",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bates c",
+   "gpid": "333",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Clayton c",
+   "gpid": "334",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Trigg c",
+   "gpid": "335",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McNair c",
+   "gpid": "336",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kershaw c",
+   "gpid": "337",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Law c",
+   "gpid": "338",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson c",
+   "gpid": "339",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jackson c",
+   "gpid": "340",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gregg c",
+   "gpid": "341",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Smith c",
+   "gpid": "342",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright c",
+   "gpid": "343",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Liddell c",
+   "gpid": "344",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walthall c",
+   "gpid": "345",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilson c",
+   "gpid": "346",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wood c",
+   "gpid": "347",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Polk c",
+   "gpid": "348",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Deshler c",
+   "gpid": "349",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gist c",
+   "gpid": "350",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ector c",
+   "gpid": "351",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Deas c",
+   "gpid": "352",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson6 c",
+   "gpid": "353",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Manigault c",
+   "gpid": "354",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gracie c",
+   "gpid": "355",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Russell c",
+   "gpid": "356",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Crews c",
+   "gpid": "357",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Armstrong c",
+   "gpid": "358",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Davidson c",
+   "gpid": "359",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Morgan c",
+   "gpid": "360",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rodney c",
+   "gpid": "361",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Harrison c",
+   "gpid": "362",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Forrest c",
+   "gpid": "363",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Scott c",
+   "gpid": "366",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1 Artillery c",
+   "gpid": "364",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2 Artillery c",
+   "gpid": "365",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3 Artillery c",
+   "gpid": "367",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/10/13 v",
+   "gpid": "369",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/14/13 v",
+   "gpid": "370",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/17 v",
+   "gpid": "371",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/15 v",
+   "gpid": "372",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/7/17 v",
+   "gpid": "373",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/17 v",
+   "gpid": "374",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/6/17 v",
+   "gpid": "375",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/9/13 v",
+   "gpid": "376",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/12/13 v",
+   "gpid": "377",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/12/13 v",
+   "gpid": "378",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/9/13 v",
+   "gpid": "368",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/15 v",
+   "gpid": "379",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/7/17 v",
+   "gpid": "380",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/10/13 v",
+   "gpid": "381",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/14/13 v",
+   "gpid": "382",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/17 v",
+   "gpid": "383",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/7/17 v",
+   "gpid": "384",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/L/2Il v",
+   "gpid": "385",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/H/1Il v",
+   "gpid": "386",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "7/12Wi v",
+   "gpid": "387",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/D/1Il v",
+   "gpid": "388",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6/C/1Mo v",
+   "gpid": "389",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3Oh v",
+   "gpid": "390",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/B/1Il v",
+   "gpid": "391",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/8Mi v",
+   "gpid": "392",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "12/16Oh v",
+   "gpid": "393",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "14/A/2Il v",
+   "gpid": "394",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "10/ Chicago Mercantile Battery",
+   "gpid": "395",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "14/1In v",
+   "gpid": "396",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "12/2Oh v",
+   "gpid": "397",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "7/M/1Mo v",
+   "gpid": "398",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "9/7Mi v",
+   "gpid": "399",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "7/6Wi v",
+   "gpid": "400",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "10/17Oh v",
+   "gpid": "401",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "7/11Oh v",
+   "gpid": "402",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "12/A/1Mo v",
+   "gpid": "403",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "9/1Wi v",
+   "gpid": "404",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "6 Mo Cavalry v",
+   "gpid": "405",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "USA Supply Train v",
+   "gpid": "406",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "USA VP x1",
+   "gpid": "407",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "USA VP x10",
+   "gpid": "408",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "USA VP x100",
+   "gpid": "409",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/A/1Il v",
+   "gpid": "410",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Buford/Loring v",
+   "gpid": "412",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cockrell/Bowen v",
+   "gpid": "413",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Green/Bowen v",
+   "gpid": "414",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lee/Stevenson v",
+   "gpid": "415",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Barton/Stevenson v",
+   "gpid": "416",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Featherstone/Loring v",
+   "gpid": "417",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Herbert/Forney v",
+   "gpid": "418",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Moore/Forney v",
+   "gpid": "419",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cumming/Stevenson v",
+   "gpid": "420",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Baldwin/Smith v",
+   "gpid": "421",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reynolds/Stevenson v",
+   "gpid": "422",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Barton/Stevenson 7 v",
+   "gpid": "423",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Tilghman/Loring v",
+   "gpid": "424",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Vaughn/Smith v",
+   "gpid": "425",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Shoup/Smith v",
+   "gpid": "426",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jackson/Stevenson v",
+   "gpid": "427",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "42GA/Barton/Stevenson v",
+   "gpid": "428",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "39GA/Cumming/Stevenson v",
+   "gpid": "429",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "56GA/Cumming/Stevenson v",
+   "gpid": "430",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "57GA/Cumming/Stevenson v",
+   "gpid": "431",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "34GA/Cumming/Stevenson v",
+   "gpid": "432",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "36GA/Cumming/Stevenson v",
+   "gpid": "438",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cockrell/Bowen 8",
+   "gpid": "433",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Green/Bowen 8",
+   "gpid": "434",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cowen/Loring",
+   "gpid": "435",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wade/Bowen",
+   "gpid": "436",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Waddell/Stevenson v",
+   "gpid": "437",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McLendon/Loring v",
+   "gpid": "439",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Adams v",
+   "gpid": "444",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wofford/Loring v",
+   "gpid": "445",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Yoist/Loring v",
+   "gpid": "446",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Chust/Loring v",
+   "gpid": "447",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Guibor/Bowen v",
+   "gpid": "448",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Landes/Bowen v",
+   "gpid": "449",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Dawson/Bowen v",
+   "gpid": "450",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lowe/Bowen v",
+   "gpid": "451",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Corput/Stevenson v",
+   "gpid": "452",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Clairborne/Stevenson v",
+   "gpid": "453",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Waddell/Stevenson 2",
+   "gpid": "454",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ridley/Stevenson v",
+   "gpid": "455",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Johnston/Stevenson v",
+   "gpid": "456",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sharky/R/Stevenson",
+   "gpid": "457",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bates/W/Stevenson",
+   "gpid": "461",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Davidson/Forney v",
+   "gpid": "458",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sclater/Forney v",
+   "gpid": "459",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hogg/Forney v",
+   "gpid": "460",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sengstak/Forney v",
+   "gpid": "462",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Vance/Smith v",
+   "gpid": "463",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Tobin/Smith v",
+   "gpid": "464",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McNally/Smith v",
+   "gpid": "465",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Yates/Smith v",
+   "gpid": "466",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ridley/Stevenson 4",
+   "gpid": "467",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "CSA VP x1",
+   "gpid": "468",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "CSA VP x10",
+   "gpid": "469",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "CSA VP x100",
+   "gpid": "470",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/II r",
+   "gpid": "471",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/II r",
+   "gpid": "472",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/II r",
+   "gpid": "473",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/III r",
+   "gpid": "474",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/III r",
+   "gpid": "475",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/III r",
+   "gpid": "476",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/III r",
+   "gpid": "477",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/III r",
+   "gpid": "478",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/III r",
+   "gpid": "479",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/IV r",
+   "gpid": "480",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IV r",
+   "gpid": "481",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/IV r",
+   "gpid": "482",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/V r",
+   "gpid": "483",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/VI r",
+   "gpid": "484",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/VI r",
+   "gpid": "485",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/II r",
+   "gpid": "486",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/IV r",
+   "gpid": "487",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/V r",
+   "gpid": "488",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/V r",
+   "gpid": "489",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/V r",
+   "gpid": "490",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/VI r",
+   "gpid": "491",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/VI R",
+   "gpid": "492",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/VI r",
+   "gpid": "493",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/VI r",
+   "gpid": "494",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/II r",
+   "gpid": "495",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/IV r",
+   "gpid": "496",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/V r",
+   "gpid": "497",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/V r",
+   "gpid": "498",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/V r",
+   "gpid": "499",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1II r",
+   "gpid": "500",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/V r",
+   "gpid": "501",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/V r",
+   "gpid": "502",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/CR r",
+   "gpid": "503",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/CR r",
+   "gpid": "504",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Siege r",
+   "gpid": "505",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "II Corps r",
+   "gpid": "506",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "III Corps r",
+   "gpid": "507",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "IV Corps r",
+   "gpid": "508",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "V Corps",
+   "gpid": "509",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1R r",
+   "gpid": "510",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2R r",
+   "gpid": "511",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3R r",
+   "gpid": "512",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4R r",
+   "gpid": "513",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "5R r",
+   "gpid": "514",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "VI Corps r",
+   "gpid": "515",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Supply Train r",
+   "gpid": "516",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lawton r",
+   "gpid": "517",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Elzey r",
+   "gpid": "518",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Semmes r",
+   "gpid": "519",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pickett r",
+   "gpid": "520",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gregg r",
+   "gpid": "521",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Branch r",
+   "gpid": "522",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Winder r",
+   "gpid": "523",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Griffith r",
+   "gpid": "524",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "GB Anderson r",
+   "gpid": "525",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ripley r",
+   "gpid": "526",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pryor r",
+   "gpid": "527",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Field r",
+   "gpid": "528",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "JR Anderson r",
+   "gpid": "529",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pender r",
+   "gpid": "530",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Trimble r",
+   "gpid": "531",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Taylor r",
+   "gpid": "532",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hood r",
+   "gpid": "533",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Armistead r",
+   "gpid": "534",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Garland r",
+   "gpid": "535",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "RH Anderson r",
+   "gpid": "536",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cunningham r",
+   "gpid": "537",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "GT Anderson r",
+   "gpid": "538",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright r",
+   "gpid": "539",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Colquit r",
+   "gpid": "540",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilcox r",
+   "gpid": "541",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Fulkerson r",
+   "gpid": "542",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Law r",
+   "gpid": "543",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cobb r",
+   "gpid": "544",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kershaw r",
+   "gpid": "545",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mahone r",
+   "gpid": "546",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rodes r",
+   "gpid": "547",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kemper r",
+   "gpid": "548",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Featherston r",
+   "gpid": "549",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Archer r",
+   "gpid": "550",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Toombs r",
+   "gpid": "551",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Johnson r",
+   "gpid": "552",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stuart r",
+   "gpid": "553",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jones r",
+   "gpid": "554",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cutts r",
+   "gpid": "555",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Brown r",
+   "gpid": "556",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Richardson r",
+   "gpid": "557",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Nelson r",
+   "gpid": "558",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "SD Lee r",
+   "gpid": "559",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/II f",
+   "gpid": "411",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/V f",
+   "gpid": "560",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/I f",
+   "gpid": "561",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/V f",
+   "gpid": "562",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/VI f",
+   "gpid": "563",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/VI f",
+   "gpid": "564",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/VI f",
+   "gpid": "565",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/VI f",
+   "gpid": "566",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/VI f",
+   "gpid": "567",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/VI f",
+   "gpid": "568",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/V f",
+   "gpid": "569",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/IX f",
+   "gpid": "570",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/VI f",
+   "gpid": "571",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/VI f",
+   "gpid": "572",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/V f",
+   "gpid": "573",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/V f",
+   "gpid": "574",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/IX f",
+   "gpid": "575",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/III f",
+   "gpid": "576",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/III f",
+   "gpid": "577",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/IX f",
+   "gpid": "578",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/I f",
+   "gpid": "579",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IX f",
+   "gpid": "580",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/IX f",
+   "gpid": "581",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/III f",
+   "gpid": "582",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/III f",
+   "gpid": "583",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/II f",
+   "gpid": "584",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/III f",
+   "gpid": "585",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/III f",
+   "gpid": "586",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/II f",
+   "gpid": "587",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/III f",
+   "gpid": "588",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/I f",
+   "gpid": "589",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/1/I f",
+   "gpid": "590",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/II f",
+   "gpid": "591",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/V f",
+   "gpid": "592",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/II f",
+   "gpid": "593",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/III f",
+   "gpid": "594",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/IX f",
+   "gpid": "595",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/II f",
+   "gpid": "596",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/II f",
+   "gpid": "597",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/IX f",
+   "gpid": "598",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/I f",
+   "gpid": "599",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/I f",
+   "gpid": "600",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/I f",
+   "gpid": "601",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/I f",
+   "gpid": "602",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/VI f",
+   "gpid": "603",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/V f",
+   "gpid": "604",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/C/L f",
+   "gpid": "605",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/C/C f",
+   "gpid": "606",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/C/R",
+   "gpid": "607",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/C/R f",
+   "gpid": "608",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "R f",
+   "gpid": "609",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "RC f",
+   "gpid": "610",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "LC f",
+   "gpid": "611",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "L f",
+   "gpid": "612",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "LG f",
+   "gpid": "613",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "RG f",
+   "gpid": "614",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "V Corps f",
+   "gpid": "615",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "III Corps f",
+   "gpid": "616",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Early f",
+   "gpid": "617",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Taliafero f",
+   "gpid": "618",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ransom f",
+   "gpid": "619",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lawton f",
+   "gpid": "620",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kershaw f",
+   "gpid": "621",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rodes f",
+   "gpid": "622",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Colquit f",
+   "gpid": "623",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cobb f",
+   "gpid": "624",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Semmes f",
+   "gpid": "625",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Armistead f",
+   "gpid": "626",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Trimble f",
+   "gpid": "627",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Grimes f",
+   "gpid": "628",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Iverson f",
+   "gpid": "630",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Doles f",
+   "gpid": "631",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Thomas f",
+   "gpid": "632",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Robertson f",
+   "gpid": "633",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Garnett f",
+   "gpid": "634",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kemper f",
+   "gpid": "635",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Featherstone f",
+   "gpid": "636",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Toombs f",
+   "gpid": "637",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hays f",
+   "gpid": "638",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Brockenbrough f",
+   "gpid": "639",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pender f",
+   "gpid": "640",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilcox f",
+   "gpid": "641",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson f",
+   "gpid": "642",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jenkins f",
+   "gpid": "643",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Law f",
+   "gpid": "644",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mahone f",
+   "gpid": "645",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Barksdale f",
+   "gpid": "646",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lane f",
+   "gpid": "647",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gregg f",
+   "gpid": "648",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Archer f",
+   "gpid": "649",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hoke f",
+   "gpid": "650",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Corse f",
+   "gpid": "651",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Perry f",
+   "gpid": "652",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright f",
+   "gpid": "653",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pendelton f",
+   "gpid": "654",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1 f",
+   "gpid": "655",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walker f",
+   "gpid": "656",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cabell f",
+   "gpid": "657",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pelham f",
+   "gpid": "658",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Hooker",
+   "gpid": "659",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Reynolds",
+   "gpid": "660",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Couch",
+   "gpid": "661",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Sickles",
+   "gpid": "662",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Meade",
+   "gpid": "663",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Genderal Sedgwick",
+   "gpid": "664",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Howard",
+   "gpid": "665",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Slocum",
+   "gpid": "666",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/I Corps h",
+   "gpid": "667",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/V Corps h",
+   "gpid": "668",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/VI Corps h",
+   "gpid": "669",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/III Corps h",
+   "gpid": "670",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/VI Corps 17 h",
+   "gpid": "671",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/II Corps h",
+   "gpid": "672",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/III Corps h",
+   "gpid": "673",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/XII Corps h",
+   "gpid": "674",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/VI Corps H",
+   "gpid": "675",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/XII Corps h",
+   "gpid": "676",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/II Corps h",
+   "gpid": "677",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/I Corps h",
+   "gpid": "678",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/XI Corps h",
+   "gpid": "679",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/V Corps h",
+   "gpid": "680",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/V Corps h",
+   "gpid": "681",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/XI Corps h",
+   "gpid": "682",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/III Corps h",
+   "gpid": "683",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/XI Corps h",
+   "gpid": "684",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/II Corps h",
+   "gpid": "685",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/I Corps h",
+   "gpid": "686",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lt/VI Corps h",
+   "gpid": "687",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Pleasanton h",
+   "gpid": "688",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Averill h",
+   "gpid": "689",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/Pleasanton h",
+   "gpid": "690",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/Averill h",
+   "gpid": "691",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "III Corps Artillery h",
+   "gpid": "692",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "I Corps Artillery h",
+   "gpid": "693",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "V Corps Artillery h",
+   "gpid": "694",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XII Corps Artillery h",
+   "gpid": "695",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reserve Artillery h",
+   "gpid": "696",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "II Corps Artillery h",
+   "gpid": "698",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XI Corps Artillery h",
+   "gpid": "697",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "VI Corps Artillery h",
+   "gpid": "699",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Lee",
+   "gpid": "700",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Jackson",
+   "gpid": "701",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Stuart",
+   "gpid": "702",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Early",
+   "gpid": "703",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Rodes",
+   "gpid": "704",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General McLaws",
+   "gpid": "705",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Colston",
+   "gpid": "706",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General Anderson",
+   "gpid": "707",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "General AP Hill",
+   "gpid": "708",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright h",
+   "gpid": "709",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Posey h",
+   "gpid": "710",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wofford h",
+   "gpid": "711",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Heth h",
+   "gpid": "712",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Thomas h",
+   "gpid": "713",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ramseur h",
+   "gpid": "714",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Doles h",
+   "gpid": "715",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Iverson h",
+   "gpid": "716",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Smith h",
+   "gpid": "717",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Perry h",
+   "gpid": "718",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mahone h",
+   "gpid": "719",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilcox h",
+   "gpid": "720",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Semmes h",
+   "gpid": "721",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Barksdale h",
+   "gpid": "722",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lane h",
+   "gpid": "723",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McGowan h",
+   "gpid": "724",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Archer h",
+   "gpid": "725",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pender h",
+   "gpid": "726",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hoke h",
+   "gpid": "727",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hays h",
+   "gpid": "728",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rodes h",
+   "gpid": "729",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Colquit h",
+   "gpid": "730",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Paxton h",
+   "gpid": "731",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Colston h",
+   "gpid": "732",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "J Jones h",
+   "gpid": "733",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Nicholls h",
+   "gpid": "734",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kershaw h",
+   "gpid": "735",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gordon h",
+   "gpid": "736",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/F Lee h",
+   "gpid": "737",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "WHF Lee h",
+   "gpid": "738",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/F Lee h",
+   "gpid": "739",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Garnett Artillery h",
+   "gpid": "740",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Crutchfield h",
+   "gpid": "741",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cabell h",
+   "gpid": "742",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walker H",
+   "gpid": "743",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Alexander h",
+   "gpid": "744",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pendelton h",
+   "gpid": "745",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Carter h",
+   "gpid": "746",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "H Jones h",
+   "gpid": "747",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Andrews h",
+   "gpid": "748",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Beckham h",
+   "gpid": "749",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/IX w",
+   "gpid": "750",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/V w",
+   "gpid": "755",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/4/V w",
+   "gpid": "756",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/IX w",
+   "gpid": "757",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/II w",
+   "gpid": "758",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/II w",
+   "gpid": "759",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/II w",
+   "gpid": "760",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/II w",
+   "gpid": "761",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "TD w",
+   "gpid": "762",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/IX w",
+   "gpid": "763",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/V w",
+   "gpid": "764",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/VI w",
+   "gpid": "765",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/VI w",
+   "gpid": "766",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/4/II w",
+   "gpid": "767",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/4/II w",
+   "gpid": "768",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/VI w",
+   "gpid": "769",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/VI w",
+   "gpid": "770",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/VI w",
+   "gpid": "771",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/VI w",
+   "gpid": "772",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/VI w",
+   "gpid": "773",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/VI w",
+   "gpid": "774",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/2/VI w",
+   "gpid": "775",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/II w",
+   "gpid": "776",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/II w",
+   "gpid": "777",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/1/II w",
+   "gpid": "778",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "4/1/VI w",
+   "gpid": "779",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/V w",
+   "gpid": "780",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/V w",
+   "gpid": "781",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/V w",
+   "gpid": "782",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/II w",
+   "gpid": "783",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/II w",
+   "gpid": "784",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "TD6 w",
+   "gpid": "785",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/4/V w",
+   "gpid": "786",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/4/V w",
+   "gpid": "787",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/V w",
+   "gpid": "788",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/V w",
+   "gpid": "789",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/V w",
+   "gpid": "790",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IX w",
+   "gpid": "791",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "V Corps w",
+   "gpid": "792",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "VI Corps w",
+   "gpid": "793",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "II Corps w",
+   "gpid": "794",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "IX Corps w",
+   "gpid": "795",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Kirkland w",
+   "gpid": "752",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walker w",
+   "gpid": "796",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lane w",
+   "gpid": "797",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Scales w",
+   "gpid": "798",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McGowan w",
+   "gpid": "799",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Henagan",
+   "gpid": "800",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Thomas w",
+   "gpid": "801",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wofford w",
+   "gpid": "802",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jenkins w",
+   "gpid": "803",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mahone w",
+   "gpid": "804",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cooke w",
+   "gpid": "805",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gordon w",
+   "gpid": "806",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Daniel w",
+   "gpid": "807",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hunton w",
+   "gpid": "808",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Corse w",
+   "gpid": "809",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stonewall w",
+   "gpid": "810",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jones w",
+   "gpid": "811",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Battle w",
+   "gpid": "812",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pegram w",
+   "gpid": "813",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hays w",
+   "gpid": "814",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Davis w",
+   "gpid": "815",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ramseur w",
+   "gpid": "816",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Humphreys w",
+   "gpid": "817",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bryan w",
+   "gpid": "818",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson w",
+   "gpid": "819",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gregg w",
+   "gpid": "820",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Law w",
+   "gpid": "821",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Harris w",
+   "gpid": "822",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Perrin w",
+   "gpid": "823",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stafford w",
+   "gpid": "824",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stuart w",
+   "gpid": "825",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Doles w",
+   "gpid": "826",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Johnston w",
+   "gpid": "827",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Benning w",
+   "gpid": "828",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright w",
+   "gpid": "829",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Perry w",
+   "gpid": "830",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1st Corps w",
+   "gpid": "831",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2nd Corps w",
+   "gpid": "832",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3rd Corps w",
+   "gpid": "833",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Terry w",
+   "gpid": "834",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/IV ch",
+   "gpid": "753",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/IV ch",
+   "gpid": "835",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XIV ch",
+   "gpid": "836",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/IV ch",
+   "gpid": "837",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/IV ch",
+   "gpid": "838",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/IV ch",
+   "gpid": "839",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/IV ch",
+   "gpid": "840",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/IV ch",
+   "gpid": "841",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/XIV ch",
+   "gpid": "842",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/XIV ch",
+   "gpid": "843",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/XIV ch",
+   "gpid": "844",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XIV ch",
+   "gpid": "845",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/4/XV ch",
+   "gpid": "846",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/4/XV ch",
+   "gpid": "847",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/XIV ch",
+   "gpid": "848",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/XIV ch",
+   "gpid": "849",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/1/XIV ch",
+   "gpid": "850",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/1/XV ch",
+   "gpid": "851",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/1/XV ch",
+   "gpid": "852",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XV ch",
+   "gpid": "853",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XV ch",
+   "gpid": "854",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XVII ch",
+   "gpid": "855",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XVII ch",
+   "gpid": "856",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XVII ch",
+   "gpid": "857",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XI ch",
+   "gpid": "858",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XI ch",
+   "gpid": "859",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/2/XII ch",
+   "gpid": "860",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/2/XII ch",
+   "gpid": "861",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/2/XII ch",
+   "gpid": "862",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "1/3/XI ch",
+   "gpid": "863",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2/3/XI ch",
+   "gpid": "864",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3/3/XI ch",
+   "gpid": "865",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "2nd Cavalry ch",
+   "gpid": "866",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "3rd Cavalry ch",
+   "gpid": "867",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XI Corps ch",
+   "gpid": "868",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XII Corps ch",
+   "gpid": "869",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XV Corps ch",
+   "gpid": "870",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "XIV Corps ch",
+   "gpid": "871",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reserve Artillery ch",
+   "gpid": "872",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sherman ch",
+   "gpid": "873",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Polk ch",
+   "gpid": "754",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Smith ch",
+   "gpid": "909",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lowrey ch",
+   "gpid": "910",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wilson ch",
+   "gpid": "911",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Gist ch",
+   "gpid": "912",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Deas ch",
+   "gpid": "913",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Quarles ch",
+   "gpid": "914",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Stovall ch",
+   "gpid": "915",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jackson ch",
+   "gpid": "916",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Moore ch",
+   "gpid": "917",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Pettus ch",
+   "gpid": "918",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Wright ch",
+   "gpid": "919",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Vaughan ch",
+   "gpid": "920",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Anderson ch",
+   "gpid": "921",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bates ch",
+   "gpid": "922",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reynold ch",
+   "gpid": "923",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cumming ch",
+   "gpid": "924",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Brown ch",
+   "gpid": "925",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Clayton ch",
+   "gpid": "926",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Adams ch",
+   "gpid": "927",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Liddell ch",
+   "gpid": "928",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Manigault ch",
+   "gpid": "929",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lewis ch",
+   "gpid": "930",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Finley ch",
+   "gpid": "931",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Strahl ch",
+   "gpid": "932",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Maney ch",
+   "gpid": "933",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walthall ch",
+   "gpid": "934",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sanford ch",
+   "gpid": "935",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "CSA Reserve ch",
+   "gpid": "936",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Smith Artillery ch",
+   "gpid": "937",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Calvert ch",
+   "gpid": "938",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Cobb ch",
+   "gpid": "939",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hindman ch",
+   "gpid": "940",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Slocumb ch",
+   "gpid": "941",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Martin ch",
+   "gpid": "942",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Corput ch",
+   "gpid": "943",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "USA Control",
+   "gpid": "751",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McClellan AoP",
+   "gpid": "102",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hooker I Corps",
+   "gpid": "103",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sumner II Corps",
+   "gpid": "104",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Porter V Corps",
+   "gpid": "105",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Franklin VI Corps",
+   "gpid": "106",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Burnside IX Corps",
+   "gpid": "107",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Mansfield XII Corps",
+   "gpid": "108",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lee a",
+   "gpid": "109",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Longstreet I Corps",
+   "gpid": "110",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "R Anderson",
+   "gpid": "111",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "DR Jones",
+   "gpid": "112",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Jackson II Corps",
+   "gpid": "113",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "DH Hill",
+   "gpid": "114",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Johnston",
+   "gpid": "115",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Polk s",
+   "gpid": "116",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bragg s",
+   "gpid": "117",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hardee",
+   "gpid": "118",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Breckinridge",
+   "gpid": "119",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Lee a",
+   "gpid": "120",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Longstreet I Corps",
+   "gpid": "121",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Ewell",
+   "gpid": "122",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "AP Hill",
+   "gpid": "123",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Bragg AoT",
+   "gpid": "124",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Buckner",
+   "gpid": "125",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "L Polk c",
+   "gpid": "126",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hood",
+   "gpid": "127",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "DH Hill c",
+   "gpid": "128",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Walker",
+   "gpid": "129",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Longstreet c",
+   "gpid": "130",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Grant",
+   "gpid": "131",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McClernand",
+   "gpid": "132",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "W Wallace",
+   "gpid": "133",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "L Wallace",
+   "gpid": "134",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hurlbut",
+   "gpid": "135",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sherman",
+   "gpid": "136",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Prentiss",
+   "gpid": "137",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Buell",
+   "gpid": "138",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McCook",
+   "gpid": "139",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Nelson",
+   "gpid": "140",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Crittendon",
+   "gpid": "141",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Meade",
+   "gpid": "142",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Reynolds",
+   "gpid": "143",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Hancock",
+   "gpid": "144",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sickles",
+   "gpid": "145",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sykes",
+   "gpid": "146",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Sedgwick",
+   "gpid": "147",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Howard",
+   "gpid": "148",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Slocum",
+   "gpid": "149",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Rosecrans",
+   "gpid": "150",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Thomas",
+   "gpid": "151",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "McCook c",
+   "gpid": "152",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Crittendon c",
+   "gpid": "153",
+   "has_img": true,
+   "layered": true
+  },
+  {
+   "name": "Granger",
+   "gpid": "154",
+   "has_img": true,
+   "layered": true
+  }
+ ],
+ "bundled_setups": [
+  {
+   "name": "Shiloh",
+   "file": "Shiloh Start.vsav"
+  },
+  {
+   "name": "Antietam",
+   "file": "Antietam Start.vsav"
+  },
+  {
+   "name": "Cemetery Hill",
+   "file": "Cemetery Hill Start.vsav"
+  },
+  {
+   "name": "Chickamauga",
+   "file": "Chickamauga Start.vsav"
+  },
+  {
+   "name": "Fredericksburg",
+   "file": "Fredericksburg Start.vsav"
+  },
+  {
+   "name": "Hooker and Lee",
+   "file": "Hooker and Lee Start.vsav"
+  },
+  {
+   "name": "Grand Chancellorsville",
+   "file": "Grand Chancellorsville Start.vsav"
+  },
+  {
+   "name": "Chattanooga",
+   "file": "Chattanooga Start.vsav"
+  },
+  {
+   "name": "Wilderness",
+   "file": "Wilderness Start.vsav"
+  },
+  {
+   "name": "Road to Richmond",
+   "file": "R to Richmond Start.vsav"
+  },
+  {
+   "name": "Road to Vicksburg",
+   "file": "R to Vicksburg Start.vsav"
+  }
+ ],
+ "charts": [
+  "Quick Start",
+  "Alternate CRT"
+ ]
+}

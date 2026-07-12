@@ -1,0 +1,13 @@
+{
+  "note": "Manual proofing overrides, read from the map art at high zoom (2026-07-12): bridge brackets where the Savannah road crosses Snake Creek at 0904|0905; ford hatch marks on Snake Creek at 0704|0705 and 0705|0706; the River Ferry (circled F in 1608, arrows to both banks) at 1509-1608-1709. Hex 1608 becomes terrain 'ferry_water' so that ONLY the ferry hexsides (3 MP override per the printed TEC) can enter it — all other approaches price at the unreachable ferry_water terrain cost.",
+  "hexes": {
+    "1608": { "t": "ferry_water" }
+  },
+  "sides": {
+    "0904|0905": { "creek": true, "bridge": true, "crossing": true },
+    "0704|0705": { "creek": true, "ford": true, "crossing": true },
+    "0705|0706": { "creek": true, "ford": true, "crossing": true },
+    "1509|1608": { "ferry": true },
+    "1608|1709": { "ferry": true }
+  }
+}

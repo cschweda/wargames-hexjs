@@ -1,0 +1,20 @@
+{
+  "name": "@wargame/ingest",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "VASSAL .vmod -> game.json skeleton (Tier 0): grid geometry, sides, counters, setups, charts. Emits an honest ingest report; encodes no rules.",
+  "bin": {
+    "wargame-ingest": "./bin.mjs"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.3.4",
+    "fflate": "^0.8.2",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
+}

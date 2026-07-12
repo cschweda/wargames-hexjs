@@ -1,0 +1,933 @@
+{
+ "name": "Shiloh — The Battle for Tennessee, 6-7 April 1862 (historical start)",
+ "mode": "encoded",
+ "game": {
+  "turns": 13,
+  "first_player": "Confederate",
+  "turn_labels": [
+   "GT 1",
+   "GT 2",
+   "GT 3",
+   "GT 4",
+   "GT 5",
+   "GT 6",
+   "GT 7 (Night)",
+   "GT 8",
+   "GT 9",
+   "GT 10",
+   "GT 11",
+   "GT 12",
+   "GT 13"
+  ]
+ },
+ "units": [
+  {
+   "id": "101",
+   "slot": "Tyler",
+   "side": "Union",
+   "img": "tyler.png",
+   "hex": [
+    16,
+    7
+   ],
+   "str": 2,
+   "cls": "gunboat"
+  },
+  {
+   "id": "103",
+   "slot": "Gladden s",
+   "side": "Confederate",
+   "img": "gladden s.png",
+   "hex": [
+    5,
+    17
+   ],
+   "str": 7,
+   "cls": "inf"
+  },
+  {
+   "id": "104",
+   "slot": "2/5 s",
+   "side": "Union",
+   "img": "s 2-5.png",
+   "hex": [
+    15,
+    15
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "105",
+   "slot": "2/I Artillery s",
+   "side": "Confederate",
+   "img": "2-i art s.png",
+   "hex": [
+    2,
+    17
+   ],
+   "cls": "artillery",
+   "str": 2
+  },
+  {
+   "id": "106",
+   "slot": "1/4 s",
+   "side": "Union",
+   "img": "s 1-4.png",
+   "hex": [
+    11,
+    13
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "107",
+   "slot": "2A s",
+   "side": "Union",
+   "img": "s 2a.png",
+   "hex": [
+    11,
+    11
+   ],
+   "str": 4,
+   "cls": "artillery"
+  },
+  {
+   "id": "108",
+   "slot": "Wood s",
+   "side": "Confederate",
+   "img": "wood s.png",
+   "hex": [
+    6,
+    16
+   ],
+   "str": 9,
+   "cls": "inf"
+  },
+  {
+   "id": "109",
+   "slot": "1/6 s",
+   "side": "Union",
+   "img": "s 1-6.png",
+   "hex": [
+    8,
+    13
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "110",
+   "slot": "Army Artillery s",
+   "side": "Confederate",
+   "img": "army art s.png",
+   "hex": [
+    4,
+    18
+   ],
+   "cls": "artillery",
+   "str": 2
+  },
+  {
+   "id": "111",
+   "slot": "Cleburne",
+   "side": "Confederate",
+   "img": "clebrn s.png",
+   "hex": [
+    4,
+    15
+   ],
+   "cls": "inf",
+   "str": 9
+  },
+  {
+   "id": "112",
+   "slot": "5C s",
+   "side": "Union",
+   "img": "s 5c.png",
+   "hex": [
+    2,
+    11
+   ],
+   "str": 1,
+   "cls": "cavalry"
+  },
+  {
+   "id": "113",
+   "slot": "Hindman s",
+   "side": "Confederate",
+   "img": "hindmanb s.png",
+   "hex": [
+    3,
+    15
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "114",
+   "slot": "I Corps Cavalry s",
+   "side": "Confederate",
+   "img": "i corps c s.png",
+   "hex": [
+    5,
+    18
+   ],
+   "cls": "cavalry",
+   "str": 2
+  },
+  {
+   "id": "115",
+   "slot": "1/1 s",
+   "side": "Union",
+   "img": "s 1-1.png",
+   "hex": [
+    6,
+    11
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "116",
+   "slot": "1/5 s",
+   "side": "Union",
+   "img": "s 1-5.png",
+   "hex": [
+    3,
+    12
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "117",
+   "slot": "1/2 s",
+   "side": "Union",
+   "img": "s 1-2.png",
+   "hex": [
+    11,
+    12
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "119",
+   "slot": "Reserve Artillery s",
+   "side": "Confederate",
+   "img": "reserve art s.png",
+   "hex": [
+    1,
+    19
+   ],
+   "cls": "artillery",
+   "str": 4
+  },
+  {
+   "id": "120",
+   "slot": "2/II Artillery s",
+   "side": "Confederate",
+   "img": "2-ii art s.png",
+   "hex": [
+    4,
+    16
+   ],
+   "cls": "artillery",
+   "str": 3
+  },
+  {
+   "id": "121",
+   "slot": "Russell s",
+   "side": "Confederate",
+   "img": "russellb s.png",
+   "hex": [
+    2,
+    16
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "122",
+   "slot": "1A s",
+   "side": "Union",
+   "img": "s 1a.png",
+   "hex": [
+    7,
+    11
+   ],
+   "str": 4,
+   "cls": "artillery"
+  },
+  {
+   "id": "123",
+   "slot": "Statham s",
+   "side": "Confederate",
+   "img": "statham s.png",
+   "hex": [
+    2,
+    18
+   ],
+   "str": 9,
+   "cls": "inf"
+  },
+  {
+   "id": "124",
+   "slot": "Trabue s",
+   "side": "Confederate",
+   "img": "trabue s.png",
+   "hex": [
+    1,
+    18
+   ],
+   "str": 9,
+   "cls": "inf"
+  },
+  {
+   "id": "125",
+   "slot": "3/4 s",
+   "side": "Union",
+   "img": "s 3-4.png",
+   "hex": [
+    12,
+    13
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "126",
+   "slot": "Stephens s",
+   "side": "Confederate",
+   "img": "stephensb s.png",
+   "hex": [
+    3,
+    18
+   ],
+   "cls": "inf",
+   "str": 5
+  },
+  {
+   "id": "128",
+   "slot": "Chalmers s",
+   "side": "Confederate",
+   "img": "chambers s.png",
+   "hex": [
+    7,
+    18
+   ],
+   "str": 7,
+   "cls": "inf"
+  },
+  {
+   "id": "129",
+   "slot": "Pond s",
+   "side": "Confederate",
+   "img": "pondb s.png",
+   "hex": [
+    3,
+    16
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "130",
+   "slot": "3/1 s",
+   "side": "Union",
+   "img": "s 3-1.png",
+   "hex": [
+    8,
+    12
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "131",
+   "slot": "3/5 s",
+   "side": "Union",
+   "img": "s 3-5.png",
+   "hex": [
+    4,
+    12
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "132",
+   "slot": "2/6 s",
+   "side": "Union",
+   "img": "s 2-6.png",
+   "hex": [
+    9,
+    14
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "133",
+   "slot": "6A s",
+   "side": "Union",
+   "img": "s 6a.png",
+   "hex": [
+    10,
+    13
+   ],
+   "str": 2,
+   "cls": "artillery"
+  },
+  {
+   "id": "134",
+   "slot": "Jackson s",
+   "side": "Confederate",
+   "img": "jacksonb s.png",
+   "hex": [
+    8,
+    18
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "135",
+   "slot": "Army A s",
+   "side": "Union",
+   "img": "s army a.png",
+   "hex": [
+    8,
+    9
+   ],
+   "str": 5,
+   "cls": "artillery"
+  },
+  {
+   "id": "136",
+   "slot": "5A s",
+   "side": "Union",
+   "img": "s 5a.png",
+   "hex": [
+    4,
+    11
+   ],
+   "str": 3,
+   "cls": "artillery"
+  },
+  {
+   "id": "137",
+   "slot": "Army s",
+   "side": "Union",
+   "img": "s army.png",
+   "hex": [
+    9,
+    10
+   ],
+   "str": 3,
+   "cls": "inf"
+  },
+  {
+   "id": "138",
+   "slot": "3/2 s",
+   "side": "Union",
+   "img": "s 3-2.png",
+   "hex": [
+    10,
+    11
+   ],
+   "str": 8,
+   "cls": "inf"
+  },
+  {
+   "id": "139",
+   "slot": "Johnson s",
+   "side": "Confederate",
+   "img": "johnsonb s.png",
+   "hex": [
+    4,
+    17
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "140",
+   "slot": "4/5 s",
+   "side": "Union",
+   "img": "s 4-5.png",
+   "hex": [
+    6,
+    12
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "141",
+   "slot": "6C s",
+   "side": "Union",
+   "img": "s 6c.png",
+   "hex": [
+    11,
+    14
+   ],
+   "str": 1,
+   "cls": "cavalry"
+  },
+  {
+   "id": "142",
+   "slot": "Gibson s",
+   "side": "Confederate",
+   "img": "gibsonb s.png",
+   "hex": [
+    1,
+    15
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "143",
+   "slot": "4A s",
+   "side": "Union",
+   "img": "s 4a.png",
+   "hex": [
+    12,
+    12
+   ],
+   "str": 3,
+   "cls": "artillery"
+  },
+  {
+   "id": "144",
+   "slot": "6 s",
+   "side": "Union",
+   "img": "s 6.png",
+   "hex": [
+    10,
+    14
+   ],
+   "str": 5,
+   "cls": "inf"
+  },
+  {
+   "id": "145",
+   "slot": "2/1 s",
+   "side": "Union",
+   "img": "s 2-1.png",
+   "hex": [
+    7,
+    12
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "147",
+   "slot": "1/II Artillery s",
+   "side": "Confederate",
+   "img": "1-ii art s.png",
+   "hex": [
+    6,
+    17
+   ],
+   "cls": "artillery",
+   "str": 1
+  },
+  {
+   "id": "148",
+   "slot": "1/I Artillery s",
+   "side": "Confederate",
+   "img": "1-i art s.png",
+   "hex": [
+    3,
+    17
+   ],
+   "cls": "artillery",
+   "str": 2
+  },
+  {
+   "id": "149",
+   "slot": "Bowen s",
+   "side": "Confederate",
+   "img": "bowen s.png",
+   "hex": [
+    3,
+    19
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "150",
+   "slot": "2/4 s",
+   "side": "Union",
+   "img": "s 2-4.png",
+   "hex": [
+    8,
+    10
+   ],
+   "str": 6,
+   "cls": "inf"
+  },
+  {
+   "id": "151",
+   "slot": "Army Cavalry s",
+   "side": "Confederate",
+   "img": "army c s.png",
+   "hex": [
+    1,
+    16
+   ],
+   "cls": "cavalry",
+   "str": 3
+  },
+  {
+   "id": "152",
+   "slot": "Anderson s",
+   "side": "Confederate",
+   "img": "andersonb s.png",
+   "hex": [
+    2,
+    15
+   ],
+   "cls": "inf",
+   "str": 6
+  },
+  {
+   "id": "153",
+   "slot": "III Artillery s",
+   "side": "Confederate",
+   "img": "iii art s.png",
+   "hex": [
+    5,
+    16
+   ],
+   "cls": "artillery",
+   "str": 4
+  },
+  {
+   "id": "154",
+   "slot": "4C s",
+   "side": "Union",
+   "img": "s 4c.png",
+   "hex": [
+    13,
+    13
+   ],
+   "str": 1,
+   "cls": "cavalry"
+  },
+  {
+   "id": "155",
+   "slot": "Stewart s",
+   "side": "Confederate",
+   "img": "stewart s.png",
+   "hex": [
+    1,
+    17
+   ],
+   "str": 6,
+   "cls": "artillery"
+  },
+  {
+   "id": "156",
+   "slot": "2/2 s",
+   "side": "Union",
+   "img": "s 2-2.png",
+   "hex": [
+    14,
+    13
+   ],
+   "str": 8,
+   "cls": "inf"
+  }
+ ],
+ "reserve": [
+  {
+   "id": "r501",
+   "slot": "10/4 s",
+   "side": "Union",
+   "img": "s 10-4.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 5,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r601",
+   "slot": "4/2 s",
+   "side": "Union",
+   "img": "s 4-2.png",
+   "str": 6,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r602",
+   "slot": "3/3 s",
+   "side": "Union",
+   "img": "s 3-3.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "r603",
+   "slot": "22/4 s",
+   "side": "Union",
+   "img": "s 22-4.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r604",
+   "slot": "11/5 s",
+   "side": "Union",
+   "img": "s 11-5.png",
+   "str": 6,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r605",
+   "slot": "14/5 s",
+   "side": "Union",
+   "img": "s 14-5.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r606",
+   "slot": "5A r s",
+   "side": "Union",
+   "img": "s 5a.png",
+   "str": 3,
+   "cls": "artillery",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r607",
+   "slot": "19/4 s",
+   "side": "Union",
+   "img": "s 19-4.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r608",
+   "slot": "3A s",
+   "side": "Union",
+   "img": "s 3a.png",
+   "str": 2,
+   "cls": "artillery",
+   "due": 6,
+   "entry": [
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "r609",
+   "slot": "2/3 s",
+   "side": "Union",
+   "img": "s 2-3.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "r901",
+   "slot": "6/2 s",
+   "side": "Union",
+   "img": "s 6-2.png",
+   "str": 6,
+   "cls": "inf",
+   "due": 9,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r902",
+   "slot": "2bA s",
+   "side": "Union",
+   "img": "s 2aa.png",
+   "str": 1,
+   "cls": "artillery",
+   "due": 9,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "r610",
+   "slot": "3C s",
+   "side": "Union",
+   "img": "s 3c.png",
+   "str": 1,
+   "cls": "cavalry",
+   "due": 6,
+   "entry": [
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "r611",
+   "slot": "1/3 s",
+   "side": "Union",
+   "img": "s 1-3.png",
+   "str": 5,
+   "cls": "inf",
+   "due": 6,
+   "entry": [
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "r903",
+   "slot": "5/2 s",
+   "side": "Union",
+   "img": "s 5-2.png",
+   "str": 6,
+   "cls": "inf",
+   "due": 9,
+   "entry": [
+    [
+     14,
+     8
+    ],
+    [
+     19,
+     4
+    ]
+   ]
+  }
+ ],
+ "vp": {
+  "per_enemy_csp_eliminated": 1,
+  "start_occupation": {
+   "union": [
+    "1408"
+   ]
+  },
+  "winner_rule": {
+   "kind": "shiloh_1975",
+   "landing": "1408",
+   "csa_ratio": 2,
+   "union_frac": 0.5,
+   "cite": "1975 folio exclusive victory: CSA wins with VP >= 2x Union, or holding Pittsburg Landing (1408) with VP >= Union; Union wins holding the Landing with VP > half CSA; otherwise a draw [secondary source]"
+  }
+ },
+ "rules_scope": "Blue & Gray Standard Rules (movement, ZOC, stacking, mandatory combat, CRT, artillery bombardment, retreats/advances) fully enforced; Shiloh exclusives per the register in game.json.",
+ "provenance": "At-start positions from the module's own 'Shiloh Start.vsav' (print-verified grid); strengths read from the counter art; reinforcement turns from the module's Turn-Record-box placements matching the printed track labels; entry hexes from the 'UNION' labels printed on the map edge."
+}

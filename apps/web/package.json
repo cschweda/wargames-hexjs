@@ -1,0 +1,21 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.9.0",
+    "@wargame/engine": "workspace:*",
+    "nuxt": "^4.4.8"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.116",
+    "typescript": "^5.9.0"
+  }
+}

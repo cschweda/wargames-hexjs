@@ -1,0 +1,9 @@
+node_modules/
+.nuxt/
+.output/
+dist/
+ingest-staging/
+games/*/assets/
+live/
+*.log
+.DS_Store
