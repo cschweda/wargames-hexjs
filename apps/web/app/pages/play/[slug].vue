@@ -39,7 +39,7 @@ const showVictory = ref(false);
 const showRules = ref(false);
 
 // ------------------------------------------------------- the AI opponent
-const { aiSides, aiThinking, lastAiProposal, suggestion, akSupplyChoice } = G;
+const { aiSides, aiThinking, aiPaused, lastAiProposal, suggestion, akSupplyChoice } = G;
 const akInfo = computed(() => {
   void version.value;
   const g = gate.value as unknown as { usablePorts?: (s: string) => Array<{ name: string; hex: [number, number] }>; s: { supplyPool?: Record<string, string[]>; mover: string; phase: string } };
@@ -52,6 +52,29 @@ const akInfo = computed(() => {
   };
 });
 const sideOrder = computed(() => gate.value?.spec.sideOrder ?? ["A", "B"]);
+// changing the opponent mode restarts the game; ask first if one is underway
+const pendingMode = ref<string | null>(null);
+let pausedByModal = false;
+function applyMode(v: string) {
+  const [a, b] = sideOrder.value;
+  if (v === "hotseat") G.setAiSides([]);
+  else if (v === "watch") G.setAiSides([a!, b!]);
+  else G.setAiSides([v.slice(3)]);
+  G.newGame();
+}
+function dismissModeChange() {
+  pendingMode.value = null;
+  if (pausedByModal) {
+    pausedByModal = false;
+    if (aiPaused.value) G.toggleAiPause();
+  }
+}
+function confirmModeChange() {
+  const v = pendingMode.value!;
+  pausedByModal = false;
+  pendingMode.value = null;
+  applyMode(v);
+}
 const opponentChoice = computed({
   get() {
     const s = aiSides.value;
@@ -61,10 +84,18 @@ const opponentChoice = computed({
     return s.has(a!) ? `ai:${a}` : `ai:${b}`;
   },
   set(v: string) {
-    const [a, b] = sideOrder.value;
-    if (v === "hotseat") G.setAiSides([]);
-    else if (v === "watch") G.setAiSides([a!, b!]);
-    else G.setAiSides([v.slice(3)]);
+    if (v === opponentChoice.value) return;
+    const progressed = !!gate.value?.log.some((e) => e.action && e.verdict?.legal);
+    if (!progressed) {
+      applyMode(v);
+      return;
+    }
+    pendingMode.value = v;
+    // hold the AI while the player decides
+    if (!aiPaused.value && aiSides.value.size > 0) {
+      G.toggleAiPause();
+      pausedByModal = true;
+    }
   },
 });
 const opponentItems = computed(() => {
@@ -326,6 +357,8 @@ const guidance = computed(() => {
   const f = flow.value;
   if (!f || f.over) return null;
   if (replayGate.value) return "Replay — the slider scrubs the log; Live returns to the game";
+  if (aiPaused.value) return "AI paused — look around freely · Space resumes";
+  if (aiSides.value.size === 2) return "Watching AI vs AI · Space pauses";
   const d = decision.value;
   if (d?.kind === "retreat") return `${d.retreat.side} must retreat ${retreatInfo.value?.name}: click a lit hex [7.71]`;
   if (d?.kind === "exchange") return "Choose the exchange losses in the panel [7.6]";
@@ -356,6 +389,27 @@ const guidance = computed(() => {
             <span v-if="aiThinking" class="flex items-center gap-1 text-[11px] text-amber-200/90">
               <UIcon name="i-lucide-loader-circle" class="size-3.5 animate-spin" /> AI
             </span>
+            <UButton
+              v-if="aiPaused"
+              size="xs"
+              color="warning"
+              variant="soft"
+              icon="i-lucide-play"
+              title="Space also resumes"
+              @click="G.toggleAiPause()"
+            >
+              AI paused
+            </UButton>
+            <UButton
+              v-else-if="aiSides.size > 0 && !flow.over"
+              size="xs"
+              color="neutral"
+              variant="ghost"
+              icon="i-lucide-pause"
+              title="Pause the AI (Space)"
+              aria-label="Pause the AI"
+              @click="G.toggleAiPause()"
+            />
             <USelect
               v-model="opponentChoice"
               :items="opponentItems"
@@ -730,6 +784,24 @@ const guidance = computed(() => {
         <div class="flex gap-2 justify-end w-full">
           <UButton color="neutral" variant="outline" @click="G.newGame()">New game</UButton>
           <UButton color="primary" icon="i-lucide-play" @click="G.resumeSaved()">Resume (re-verified)</UButton>
+        </div>
+      </template>
+    </UModal>
+
+    <!-- opponent-mode change restarts the game -->
+    <UModal :open="!!pendingMode" title="Start a new game?" @update:open="dismissModeChange()">
+      <template #body>
+        <p class="text-sm text-stone-300">
+          Changing the opponent mode restarts the game from the beginning — the current game will be lost.
+          (The log stays in your save file if you exported one.)
+        </p>
+      </template>
+      <template #footer>
+        <div class="flex gap-2 justify-end w-full">
+          <UButton color="neutral" variant="outline" @click="dismissModeChange()">Keep playing</UButton>
+          <UButton color="primary" icon="i-lucide-refresh-cw" @click="confirmModeChange()">
+            Start new game
+          </UButton>
         </div>
       </template>
     </UModal>

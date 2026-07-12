@@ -702,6 +702,12 @@ function onKey(e: KeyboardEvent) {
   if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
   const g = gate.value;
   if (!g || replayGate.value) return;
+  // Space pauses/resumes the AI (skip buttons: space is their activation key)
+  if (e.code === "Space" && tag !== "BUTTON" && G.aiSides.value.size > 0) {
+    e.preventDefault();
+    G.toggleAiPause();
+    return;
+  }
   if (e.code === "Escape") G.clearSelection();
   if (e.code === "KeyN" || e.code === "KeyB") {
     const dir = e.code === "KeyN" ? 1 : -1;

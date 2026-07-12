@@ -56,6 +56,8 @@ const savedLogAvailable = ref(false);
 // the AI opponent (the solo feature)
 const aiSides = shallowRef<Set<string>>(new Set());
 const aiThinking = ref(false);
+// Space pauses the AI so a spectator can look around mid-game
+const aiPaused = ref(false);
 const lastAiProposal = shallowRef<Proposal | null>(null);
 // the suggested move for the human
 const suggestion = shallowRef<Proposal | null>(null);
@@ -136,6 +138,7 @@ function newGame(seed?: number) {
   );
   savedLogAvailable.value = false;
   gateGen++;
+  aiPaused.value = false;
   clearSelection();
   autosave();
   bump();
@@ -516,6 +519,7 @@ function setAiSides(sides: string[]) {
   aiSides.value = new Set(sides);
   aiStepper = null;
   aiStepperKey = "";
+  aiPaused.value = false;
   try {
     localStorage.setItem(`wargame:${slugRef.value}:ai`, JSON.stringify(sides));
   } catch {
@@ -548,7 +552,7 @@ function aiOwesAction(): boolean {
 
 function scheduleAi(delay = 340) {
   if (aiTimer) clearTimeout(aiTimer);
-  if (!aiOwesAction()) {
+  if (aiPaused.value || !aiOwesAction()) {
     aiThinking.value = false;
     return;
   }
@@ -556,9 +560,21 @@ function scheduleAi(delay = 340) {
   aiTimer = setTimeout(stepAi, delay);
 }
 
+/** Space toggles this: the AI holds between actions, the board stays live */
+function toggleAiPause() {
+  aiPaused.value = !aiPaused.value;
+  if (aiPaused.value) {
+    if (aiTimer) clearTimeout(aiTimer);
+    aiThinking.value = false;
+  } else {
+    scheduleAi(120);
+  }
+  bump();
+}
+
 function stepAi() {
   const g = gate.value;
-  if (!g || !aiOwesAction()) {
+  if (aiPaused.value || !g || !aiOwesAction()) {
     aiThinking.value = false;
     return;
   }
@@ -701,6 +717,8 @@ export function useGame() {
     captureSupplyAction,
     aiSides,
     aiThinking,
+    aiPaused,
+    toggleAiPause,
     lastAiProposal,
     setAiSides,
     suggestion,
