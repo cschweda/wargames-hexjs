@@ -410,6 +410,16 @@ const guidance = computed(() => {
               aria-label="Pause the AI"
               @click="G.toggleAiPause()"
             />
+            <UButton
+              size="xs"
+              color="neutral"
+              :variant="G.trailWindow.value > 0 ? 'soft' : 'ghost'"
+              icon="i-lucide-route"
+              :title="`Movement trails: ${['off', 'last player turn', 'last 2 player turns'][G.trailWindow.value]} — click to change`"
+              @click="G.cycleTrailWindow()"
+            >
+              {{ G.trailWindow.value > 0 ? G.trailWindow.value : "" }}
+            </UButton>
             <USelect
               v-model="opponentChoice"
               :items="opponentItems"

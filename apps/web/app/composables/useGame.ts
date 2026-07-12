@@ -58,6 +58,38 @@ const aiSides = shallowRef<Set<string>>(new Set());
 const aiThinking = ref(false);
 // Space pauses the AI so a spectator can look around mid-game
 const aiPaused = ref(false);
+// movement trails: what changed on the board, by player-turn segment, so a
+// spectator who looked away can see the last round(s) swept onto the map
+export interface TrailEntry {
+  seg: number;
+  side: string;
+  name: string;
+  kind: "moved" | "eliminated" | "arrived";
+  from?: [number, number];
+  to?: [number, number];
+}
+const trails = shallowRef<TrailEntry[]>([]);
+const trailSeg = ref(0);
+let trailSegKey = "";
+const trailWindow = ref(2); // player turns of trails to show; 0 = off
+if (import.meta.client) {
+  const raw = Number(localStorage.getItem("wargame:trails") ?? "2");
+  trailWindow.value = [0, 1, 2].includes(raw) ? raw : 2;
+}
+function cycleTrailWindow() {
+  trailWindow.value = (trailWindow.value + 1) % 3;
+  try {
+    localStorage.setItem("wargame:trails", String(trailWindow.value));
+  } catch {
+    // storage unavailable: the choice just won't persist
+  }
+  bump();
+}
+function resetTrails() {
+  trails.value = [];
+  trailSeg.value = 0;
+  trailSegKey = "";
+}
 const lastAiProposal = shallowRef<Proposal | null>(null);
 // the suggested move for the human
 const suggestion = shallowRef<Proposal | null>(null);
@@ -139,6 +171,7 @@ function newGame(seed?: number) {
   savedLogAvailable.value = false;
   gateGen++;
   aiPaused.value = false;
+  resetTrails();
   clearSelection();
   autosave();
   bump();
@@ -164,6 +197,7 @@ function resumeSaved(): boolean {
     gate.value = markRaw(replayGate2(log));
     savedLogAvailable.value = false;
     gateGen++;
+    resetTrails();
     clearSelection();
     bump();
     scheduleAi(700);
@@ -197,6 +231,7 @@ async function loadFromFile(file: File): Promise<string | null> {
       .map((l) => JSON.parse(l)) as LogEntry[];
     gate.value = markRaw(replayGate2(log));
     gateGen++;
+    resetTrails();
     stopReplay();
     clearSelection();
     autosave();
@@ -218,6 +253,7 @@ function undo() {
   const log = g.log.slice(0, cut);
   gate.value = markRaw(replayGate2(log));
   gateGen++;
+  resetTrails();
   clearSelection();
   autosave();
   bump();
@@ -399,8 +435,29 @@ function declarableOdds(): string[] {
 function submit(side: string, action: GateAction): Verdict {
   const g = gate.value;
   if (!g) return { legal: false, reasons: ["no game loaded"] };
+  // trail bookkeeping: snapshot before, diff after — catches auto events
+  // (retreat chains, eliminations, captures) as well as the action itself
+  const before = new Map<string, { side: string; name: string; at: [number, number] }>();
+  for (const u of Object.values(g.s.units)) before.set(u.id, { side: u.side, name: u.name, at: [u.col, u.row] });
+  const segKey = `${g.s.turn}:${g.s.mover}`;
   const verdict = g.submit(side, action);
   if (verdict.legal) {
+    if (segKey !== trailSegKey) {
+      trailSegKey = segKey;
+      trailSeg.value++;
+    }
+    const seg = trailSeg.value;
+    const added: TrailEntry[] = [];
+    for (const u of Object.values(g.s.units)) {
+      const b = before.get(u.id);
+      if (!b) added.push({ seg, side: u.side, name: u.name, kind: "arrived", to: [u.col, u.row] });
+      else if (b.at[0] !== u.col || b.at[1] !== u.row) {
+        added.push({ seg, side: u.side, name: u.name, kind: "moved", from: b.at, to: [u.col, u.row] });
+      }
+      before.delete(u.id);
+    }
+    for (const b of before.values()) added.push({ seg, side: b.side, name: b.name, kind: "eliminated", from: b.at });
+    if (added.length) trails.value = [...trails.value, ...added].slice(-400);
     legalCount++;
     suggestion.value = null;
     if (action.type === "move") selectedId.value = action.unit;
@@ -719,6 +776,10 @@ export function useGame() {
     aiThinking,
     aiPaused,
     toggleAiPause,
+    trails,
+    trailSeg,
+    trailWindow,
+    cycleTrailWindow,
     lastAiProposal,
     setAiSides,
     suggestion,

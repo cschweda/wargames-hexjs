@@ -442,6 +442,76 @@ function draw() {
     });
   }
 
+  // movement trails: sweep the last player turn(s) onto the map so a
+  // spectator can see what changed without having watched it happen
+  if (!inReplay && G.trailWindow.value > 0) {
+    const minSeg = G.trailSeg.value - G.trailWindow.value + 1;
+    const entries = G.trails.value.filter((t) => t.seg >= minSeg);
+    // screen-constant stroke sizes (capped so high zoom doesn't dwarf hexes)
+    const lw = Math.min(3.5 / scale, rx * 0.18);
+    const ah = Math.min(13 / scale, rx * 0.6);
+    const dot = Math.min(5 / scale, rx * 0.24);
+    const dash: [number, number] = [Math.min(9 / scale, rx * 0.5), Math.min(6 / scale, rx * 0.33)];
+    for (const t of entries) {
+      const recent = t.seg === G.trailSeg.value;
+      const color = INK.side[t.side]?.fill ?? INK.sideFallback.fill;
+      ctx.save();
+      ctx.globalAlpha = recent ? 0.9 : 0.45;
+      if (t.kind === "moved" && t.from && t.to) {
+        const [x1, y1] = s.grid.hexToPixel(t.from[0], t.from[1]);
+        const [x2, y2] = s.grid.hexToPixel(t.to[0], t.to[1]);
+        const dx = x2 - x1;
+        const dy = y2 - y1;
+        const len = Math.hypot(dx, dy) || 1;
+        const ux = dx / len;
+        const uy = dy / len;
+        // stop the arrow short of the counter so it stays readable
+        const ex = x2 - ux * rx * 0.55;
+        const ey = y2 - uy * rx * 0.55;
+        ctx.strokeStyle = color;
+        ctx.lineWidth = lw;
+        ctx.setLineDash(dash);
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(ex, ey);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        // origin dot + arrowhead
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.arc(x1, y1, dot, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(ex, ey);
+        ctx.lineTo(ex - ux * ah - uy * ah * 0.55, ey - uy * ah + ux * ah * 0.55);
+        ctx.lineTo(ex - ux * ah + uy * ah * 0.55, ey - uy * ah - ux * ah * 0.55);
+        ctx.closePath();
+        ctx.fill();
+      } else if (t.kind === "eliminated" && t.from) {
+        const [x, y] = s.grid.hexToPixel(t.from[0], t.from[1]);
+        const r = Math.max(rx * 0.42, Math.min(12 / scale, rx * 0.8));
+        ctx.strokeStyle = color;
+        ctx.lineWidth = lw * 1.15;
+        ctx.beginPath();
+        ctx.moveTo(x - r, y - r);
+        ctx.lineTo(x + r, y + r);
+        ctx.moveTo(x + r, y - r);
+        ctx.lineTo(x - r, y + r);
+        ctx.stroke();
+      } else if (t.kind === "arrived" && t.to) {
+        const [x, y] = s.grid.hexToPixel(t.to[0], t.to[1]);
+        ctx.strokeStyle = color;
+        ctx.lineWidth = lw * 0.8;
+        ctx.setLineDash([dash[0] * 0.5, dash[1] * 0.6]);
+        ctx.beginPath();
+        ctx.arc(x, y, Math.max(rx * 0.72, Math.min(14 / scale, rx * 1.1)), 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      ctx.restore();
+    }
+  }
+
   if (!inReplay) {
     const sel = selectedId.value ? live.unit(selectedId.value) : null;
     if (sel) {

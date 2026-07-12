@@ -28,6 +28,8 @@ export const INK = {
   side: {
     Union: { fill: "#3f5f8f", text: "#eef1f6" },
     Confederate: { fill: "#948a76", text: "#221d15" },
+    Axis: { fill: "#3d4148", text: "#e8e4d8" },
+    Allied: { fill: "#a5854a", text: "#231c0e" },
   } as Record<string, { fill: string; text: string }>,
   sideFallback: { fill: "#666", text: "#fff" },
   overprint: "#c0392b",

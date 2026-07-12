@@ -46,7 +46,11 @@ enemies remain unattacked. GT 9 is a night turn: no combat, no entering
 enemy ZOC. Illegal proposals are rejected with the rule that forbids them
 (toast + the log rail; rejected entries can be hidden from display — one by
 one or all at once — without touching the log). `N`/`B` cycle units, `Esc`
-deselects. `?new=1` on a play URL skips the resume prompt.
+deselects. `?new=1` on a play URL skips the resume prompt. **Watching the
+AI:** `Space` pauses/resumes it, and the route toggle in the header sweeps
+the last one or two player turns onto the map — dashed side-colored arrows
+for moves, ✕ where units died, rings where they arrived — so you can look
+away and still see what changed.
 
 **Afrika Korps specifics:** the sidebar carries the supply game — land a
 convoy at a controlled port on the supply table [12.x], pick the sustaining
