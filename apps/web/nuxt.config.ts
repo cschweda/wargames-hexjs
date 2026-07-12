@@ -20,6 +20,10 @@ export default defineNuxtConfig({
       },
     ],
   },
+  routeRules: {
+    // baked at build time — serverless deploys have no games/ tree at runtime
+    "/api/games": { prerender: true },
+  },
   vite: {
     server: {
       fs: {

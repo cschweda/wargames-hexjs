@@ -1,0 +1,10 @@
+# Monorepo: the Nuxt app lives in apps/web; pnpm resolves the workspace
+# root automatically. Nitro auto-selects its netlify preset on Netlify and
+# emits the site to apps/web/dist + serverless functions.
+[build]
+  base = "apps/web"
+  command = "pnpm build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

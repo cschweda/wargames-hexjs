@@ -1,13 +1,17 @@
 /**
  * Game manifest: scans the repo's games/ directory (the canonical game-data
  * home) and returns each game's identity + tier for the picker.
+ *
+ * Prerendered at build time (see routeRules in nuxt.config), so deploys
+ * serve it as a static file — the games/ tree only has to exist on the
+ * build machine.
  */
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 export default defineEventHandler(() => {
-  const gamesDir = resolve(process.cwd(), "../../games");
-  if (!existsSync(gamesDir)) return [];
+  const gamesDir = [resolve(process.cwd(), "../../games"), resolve(process.cwd(), "games")].find(existsSync);
+  if (!gamesDir) return [];
   const out: Array<{
     slug: string;
     name: string;
