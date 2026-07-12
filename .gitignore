@@ -7,3 +7,4 @@ games/*/assets/
 live/
 *.log
 .DS_Store
+dist
