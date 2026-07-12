@@ -6,7 +6,7 @@
  * then reinforcement placement, then phase interactions (movement dests,
  * exits; combat targeting, bombardment).
  */
-import { INK } from "~/utils/mapInk";
+import { INK, mixHex } from "~/utils/mapInk";
 import type { GateUnit, TurnGate } from "@wargame/engine";
 
 const G = useGame();
@@ -453,10 +453,12 @@ function draw() {
     const dot = Math.min(5 / scale, rx * 0.24);
     const dash: [number, number] = [Math.min(9 / scale, rx * 0.5), Math.min(6 / scale, rx * 0.33)];
     for (const t of entries) {
-      const recent = t.seg === G.trailSeg.value;
-      const color = INK.side[t.side]?.fill ?? INK.sideFallback.fill;
+      // older player turns wash toward the paper tone and thin out, so up to
+      // three turns of history stay tellable apart at a glance
+      const age = Math.min(G.trailSeg.value - t.seg, 2);
+      const color = mixHex(INK.side[t.side]?.fill ?? INK.sideFallback.fill, INK.paper, [0, 0.45, 0.68][age]!);
       ctx.save();
-      ctx.globalAlpha = recent ? 0.9 : 0.45;
+      ctx.globalAlpha = [0.95, 0.65, 0.45][age]!;
       if (t.kind === "moved" && t.from && t.to) {
         const [x1, y1] = s.grid.hexToPixel(t.from[0], t.from[1]);
         const [x2, y2] = s.grid.hexToPixel(t.to[0], t.to[1]);
@@ -646,6 +648,29 @@ function handleClick(wx: number, wy: number) {
   const [col, row] = s.grid.pixelToHex(wx, wy);
   const key = s.hexKey(col, row);
   const here = Object.values(g.s.units).filter((u) => u.col === col && u.row === row);
+
+  // the rail's stack panel follows every click on an occupied hex
+  G.inspectedHex.value = here.length ? [col, row] : null;
+  version.value++;
+
+  // spectator clicks (AI paused, or watching AI vs AI) study the board —
+  // they never select for movement or light destinations. A pending decision
+  // the HUMAN owns still takes clicks normally.
+  const d0 = g.pendingDecision();
+  const d0Owner = d0
+    ? d0.kind === "retreat"
+      ? d0.retreat.side
+      : d0.kind === "advance"
+        ? d0.advance.side
+        : d0.exchange.side
+    : null;
+  const humanOwesDecision = !!d0Owner && !G.aiSides.value.has(d0Owner);
+  if ((G.aiPaused.value || G.aiSides.value.size === 2) && !humanOwesDecision) {
+    G.clearSelection();
+    G.inspectedHex.value = here.length ? [col, row] : null;
+    version.value++;
+    return;
+  }
 
   // 1. pending decisions own the board
   const decision = g.pendingDecision();

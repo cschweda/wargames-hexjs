@@ -71,13 +71,13 @@ export interface TrailEntry {
 const trails = shallowRef<TrailEntry[]>([]);
 const trailSeg = ref(0);
 let trailSegKey = "";
-const trailWindow = ref(2); // player turns of trails to show; 0 = off
+const trailWindow = ref(2); // player turns of trails to show (0-3); 0 = off
 if (import.meta.client) {
   const raw = Number(localStorage.getItem("wargame:trails") ?? "2");
-  trailWindow.value = [0, 1, 2].includes(raw) ? raw : 2;
+  trailWindow.value = [0, 1, 2, 3].includes(raw) ? raw : 2;
 }
 function cycleTrailWindow() {
-  trailWindow.value = (trailWindow.value + 1) % 3;
+  trailWindow.value = (trailWindow.value + 1) % 4;
   try {
     localStorage.setItem("wargame:trails", String(trailWindow.value));
   } catch {
@@ -85,6 +85,8 @@ function cycleTrailWindow() {
   }
   bump();
 }
+// the last occupied hex the player clicked — the rail lists its whole stack
+const inspectedHex = shallowRef<[number, number] | null>(null);
 function resetTrails() {
   trails.value = [];
   trailSeg.value = 0;
@@ -780,6 +782,7 @@ export function useGame() {
     trailSeg,
     trailWindow,
     cycleTrailWindow,
+    inspectedHex,
     lastAiProposal,
     setAiSides,
     suggestion,

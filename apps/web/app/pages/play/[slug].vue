@@ -353,6 +353,39 @@ const lineKey = computed(() => {
   return LINE_META.filter((e) => flags.has(e.flag));
 });
 
+// every counter on the clicked hex, for studying stacks (works while paused)
+const stackInfo = computed(() => {
+  void version.value;
+  const g = gate.value;
+  const h = G.inspectedHex.value;
+  if (!g || !h) return [];
+  return Object.values(g.s.units)
+    .filter((u) => u.col === h[0] && u.row === h[1])
+    .map((u) => ({
+      id: u.id,
+      side: u.side,
+      name: u.name,
+      att: u.att,
+      dfn: u.dfn,
+      ma: u.ma,
+      spent:
+        g.s.phase === "movement"
+          ? g.s.moved[u.id]
+            ? "moved"
+            : ""
+          : g.s.unitsAttacked.includes(u.id)
+            ? "fought"
+            : g.s.advancedUnits.includes(u.id)
+              ? "advanced"
+              : "",
+    }));
+});
+const stackTotals = computed(() => stackInfo.value.reduce((m, u) => ({ att: m.att + u.att, dfn: m.dfn + u.dfn }), { att: 0, dfn: 0 }));
+const stackHexName = computed(() => {
+  const h = G.inspectedHex.value;
+  return h && gate.value ? gate.value.spec.hexKey(h[0], h[1]) : "";
+});
+
 const guidance = computed(() => {
   const f = flow.value;
   if (!f || f.over) return null;
@@ -415,7 +448,7 @@ const guidance = computed(() => {
               color="neutral"
               :variant="G.trailWindow.value > 0 ? 'soft' : 'ghost'"
               icon="i-lucide-route"
-              :title="`Movement trails: ${['off', 'last player turn', 'last 2 player turns'][G.trailWindow.value]} — click to change`"
+              :title="`Movement trails: ${['off', 'last player turn', 'last 2 player turns', 'last 3 player turns'][G.trailWindow.value]} — click to change`"
               @click="G.cycleTrailWindow()"
             >
               {{ G.trailWindow.value > 0 ? G.trailWindow.value : "" }}
@@ -687,7 +720,29 @@ const guidance = computed(() => {
 
           <!-- unit inspector -->
           <section v-else class="p-3 border-b" style="border-color: var(--table-edge)">
-            <p class="rail-label mb-2">Unit</p>
+            <template v-if="stackInfo.length > 1">
+              <p class="rail-label mb-2">
+                Stack at {{ stackHexName }} · {{ stackInfo.length }} counters
+                · Σ {{ stackTotals.att }}-{{ stackTotals.dfn }}
+              </p>
+              <div class="flex flex-col gap-1 mb-3">
+                <button
+                  v-for="u in stackInfo"
+                  :key="u.id"
+                  class="flex items-center gap-2 px-2 py-1 rounded text-left text-xs border transition-colors"
+                  :class="u.id === selectedId
+                    ? 'border-amber-300/70 bg-amber-300/10 text-stone-100'
+                    : 'border-stone-700 text-stone-300 hover:border-stone-500'"
+                  @click="G.select(u.id === selectedId ? null : u.id)"
+                >
+                  <span class="inline-block w-3 h-3 rounded-[2px] border border-black/40 shrink-0" :style="{ background: sideColor(u.side) }" />
+                  <span class="flex-1 truncate">{{ u.name }}</span>
+                  <span class="font-mono text-stone-400">{{ u.att }}-{{ u.dfn }}-{{ u.ma }}</span>
+                  <span v-if="u.spent" class="text-[9px] uppercase tracking-wide text-stone-500">{{ u.spent }}</span>
+                </button>
+              </div>
+            </template>
+            <p v-else class="rail-label mb-2">Unit</p>
             <div v-if="selectedInfo" class="text-stone-200">
               <div class="flex items-center gap-2">
                 <span class="inline-block w-3.5 h-3.5 rounded-[3px] border border-black/40" :style="{ background: sideColor(selectedInfo.side) }" />
@@ -730,7 +785,7 @@ const guidance = computed(() => {
                 Exit via {{ k }} ({{ cost }} MP) [16.1]
               </UButton>
             </div>
-            <p v-else class="text-xs text-stone-400">
+            <p v-else-if="stackInfo.length <= 1" class="text-xs text-stone-400">
               {{ flow?.phase === "combat" ? "Click an enemy counter to build an attack — or your artillery to bombard." : "Select a counter to inspect it." }}
             </p>
           </section>

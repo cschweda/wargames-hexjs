@@ -70,7 +70,12 @@ pnpm ingest "path/to/Blue and Gray Complete.vmod" --name bg-complete
 node tools/stage-assets.mjs games/blue-and-gray-chickamauga ingest-staging/bg-complete/extracted
 ```
 
-Without the module the app runs identically in Data view.
+Without the module the app runs identically in **Data view** — a map drawn
+from `terrain.json` in the shared ink palette. That is what the public
+deploy shows for every game: the scanned map art is third-party IP, so it
+never leaves your machine (the README's art-view screenshots come from a
+locally ingested module; the Art/Data button in the header switches views
+whenever art is staged).
 
 ## Layout
 

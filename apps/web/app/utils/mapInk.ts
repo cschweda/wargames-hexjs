@@ -1,3 +1,11 @@
+/** blend two #rrggbb colors; t=0 → a, t=1 → b (used to age trail strokes) */
+export function mixHex(a: string, b: string, t: number): string {
+  const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16));
+  const pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
+  const c = pa.map((v, i) => Math.round(v + (pb[i]! - v) * t));
+  return `#${c.map((v) => v.toString(16).padStart(2, "0")).join("")}`;
+}
+
 /** The map's ink palette — 1970s SPI cartography, shared by canvas + legend. */
 export const INK = {
   paper: "#d9cfae",
