@@ -1,9 +1,10 @@
 # Monorepo: the Nuxt app lives in apps/web; pnpm resolves the workspace
-# root automatically. Nitro auto-selects its netlify preset on Netlify and
-# emits the site to apps/web/dist + serverless functions.
+# root automatically. The site is FULLY STATIC — every route (shelf, play
+# pages, the /api/games manifest) is prerendered at build time; the game
+# itself runs entirely in the browser. No serverless functions.
 [build]
   base = "apps/web"
-  command = "pnpm build"
+  command = "pnpm generate"
   publish = "dist"
 
 [build.environment]

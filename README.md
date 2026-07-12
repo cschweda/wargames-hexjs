@@ -71,7 +71,7 @@ Without the module the app runs identically in Data view.
 ## Layout
 
 ```
-packages/engine/     pure TS engine — 161 tests — no DOM, no framework
+packages/engine/     pure TS engine — 129 tests — no DOM, no framework
   src/grid.ts          staggered hex grids (VASSAL-compatible parameters)
   src/spec.ts          GameSpec: sides, stats, terrain/hexside rules, ZOC, classes
   src/movement.ts      legal destinations, incl. the AK extended solver
