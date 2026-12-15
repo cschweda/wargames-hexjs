@@ -2,3 +2,9 @@ packages:
   - packages/*
   - apps/*
   - tools/ingest
+
+# GHSA-p4f5-76q4-ffq7 (CVE-2026-140097): Vite dev-server remote code execution.
+# Force the patched releases of each line in use (Nuxt pulls 7.x, Vitest 8.x).
+overrides:
+  'vite@>=7.0.0 <7.3.8': ^7.3.8
+  'vite@>=8.0.0 <8.4.0': ^8.4.4
